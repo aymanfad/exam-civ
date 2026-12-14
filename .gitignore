@@ -2,5 +2,7 @@
 !index.html
 !assets/
 !assets/tufte-course.css
+!reference/
+!reference/dates-a-connaitre.html
 !.nojekyll
 !.gitignore

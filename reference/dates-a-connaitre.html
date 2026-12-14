@@ -1,0 +1,962 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>Fiche mémo — Toutes les dates à connaître (examen civique)</title>
+  <link rel="stylesheet" href="../assets/tufte-course.css" />
+  <style>
+    /* Cartes des dates indispensables */
+    .date-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(235px, 1fr));
+      gap: 0.85rem;
+      margin: 1.4rem 0 1.8rem;
+    }
+
+    .date-card {
+      background: var(--surface);
+      border: 1px solid var(--rule);
+      border-radius: var(--radius);
+      padding: 0.9rem 1rem;
+    }
+
+    .date-card__year {
+      display: block;
+      font-family: var(--font-sans);
+      font-size: 1.2rem;
+      font-weight: 700;
+      letter-spacing: 0.02em;
+      color: var(--crimson);
+      line-height: 1.2;
+    }
+
+    .date-card p {
+      margin: 0.35rem 0 0;
+      font-size: 0.94rem;
+      line-height: 1.45;
+    }
+
+    .date-card .who {
+      display: block;
+      margin-top: 0.4rem;
+      font-family: var(--font-sans);
+      font-size: 0.76rem;
+      color: var(--ink-muted);
+    }
+
+    /* Auto-test dépliable */
+    details.flash {
+      background: var(--surface);
+      border-left: 3px solid var(--ochre);
+      border-radius: 0 var(--radius) var(--radius) 0;
+      padding: 0.7rem 1rem;
+      margin: 0.6rem 0;
+    }
+
+    details.flash summary {
+      cursor: pointer;
+      font-family: var(--font-sans);
+      font-size: 0.92rem;
+      font-weight: 600;
+      color: var(--ink);
+    }
+
+    details.flash p {
+      margin: 0.55rem 0 0;
+      font-size: 0.96rem;
+    }
+
+    .trap-list li {
+      margin-bottom: 0.55rem;
+    }
+
+    @media (max-width: 640px) {
+      .date-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    @media print {
+      .screen-only {
+        display: none !important;
+      }
+
+      .date-grid {
+        grid-template-columns: 1fr 1fr;
+      }
+
+      .date-card {
+        break-inside: avoid;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="page-shell">
+    <nav class="course-nav">
+      <span class="brand">Préparation · Examen civique</span>
+      <div class="course-nav-links">
+        <a href="../cours-complet.html">Cours complet</a>
+        <a href="./reperes-histoire-france.html">Frise histoire</a>
+        <a href="./plan-examen-civique.html">Plan de l'examen</a>
+      </div>
+    </nav>
+
+    <header class="content-col">
+      <div class="meta-pills">
+        <span class="pill pill--accent">Fiche mémo imprimable</span>
+        <span class="pill">Histoire · Institutions · Europe · Société</span>
+        <span class="pill pill--target">Mise à jour décembre 2026</span>
+      </div>
+      <h1>Toutes les dates à connaître</h1>
+      <p class="lesson-subtitle">
+        Les repères chronologiques de l'examen civique (mention Naturalisation), classés pour être appris puis révisés sans hésitation.
+      </p>
+    </header>
+
+    <main>
+      <section class="content-col">
+        <div class="callout callout--emerald">
+          <p class="callout-title">Mode d'emploi : 3 passages</p>
+          <ol>
+            <li><strong>Passage 1 —</strong> mémorisez les <strong>21 dates indispensables</strong> (section 1).</li>
+            <li><strong>Passage 2 —</strong> lisez la <strong>frise complète</strong> (section 2) et associez chaque date à un texte ou à une figure.</li>
+            <li><strong>Passage 3 —</strong> cachez la colonne « Événement » et récitez à partir de la seule date. Terminez par l'auto-test (section 8).</li>
+          </ol>
+        </div>
+      </section>
+
+      <section class="content-col">
+        <h2>1. Les 21 dates indispensables</h2>
+        <p>
+          Si vous ne devez retenir qu'une seule chose de cette fiche, ce sont ces dates. Elles couvrent l'essentiel
+          des questions d'histoire, d'institutions, d'Europe et de société.
+        </p>
+
+        <div class="date-grid">
+          <article class="date-card">
+            <span class="date-card__year">1789</span>
+            <p><strong>Révolution française.</strong> 14 juillet : prise de la Bastille ; 26 août : Déclaration des droits de l'homme et du citoyen (DDHC).</p>
+            <span class="who">Fin de l'Ancien Régime</span>
+          </article>
+
+          <article class="date-card">
+            <span class="date-card__year">1792</span>
+            <p><strong>I<sup>re</sup> République.</strong> La République est proclamée ; <em>La Marseillaise</em> est écrite par Rouget de Lisle.</p>
+            <span class="who">Rouget de Lisle</span>
+          </article>
+
+          <article class="date-card">
+            <span class="date-card__year">1804</span>
+            <p><strong>Code civil et I<sup>er</sup> Empire.</strong> Napoléon I<sup>er</sup> devient empereur ; le Code civil unifie le droit privé.</p>
+            <span class="who">Napoléon I<sup>er</sup></span>
+          </article>
+
+          <article class="date-card">
+            <span class="date-card__year">1848</span>
+            <p><strong>II<sup>e</sup> République.</strong> Suffrage universel masculin et abolition définitive de l'esclavage (27 avril, Victor Schœlcher).</p>
+            <span class="who">Victor Schœlcher</span>
+          </article>
+
+          <article class="date-card">
+            <span class="date-card__year">1881–1882</span>
+            <p><strong>Lois Jules Ferry.</strong> École primaire gratuite (1881), puis laïque et obligatoire (1882), pour les filles et les garçons.</p>
+            <span class="who">Jules Ferry · III<sup>e</sup> République</span>
+          </article>
+
+          <article class="date-card">
+            <span class="date-card__year">1905</span>
+            <p><strong>Séparation des Églises et de l'État.</strong> Loi du 9 décembre, texte fondateur de la laïcité.</p>
+            <span class="who">Laïcité</span>
+          </article>
+
+          <article class="date-card">
+            <span class="date-card__year">1918</span>
+            <p><strong>Armistice.</strong> 11 novembre : fin des combats de la Première Guerre mondiale (1914–1918).</p>
+            <span class="who">Jour férié</span>
+          </article>
+
+          <article class="date-card">
+            <span class="date-card__year">18 juin 1940</span>
+            <p><strong>Appel du général de Gaulle.</strong> Depuis Londres, il appelle à poursuivre le combat : c'est la France libre.</p>
+            <span class="who">Charles de Gaulle</span>
+          </article>
+
+          <article class="date-card">
+            <span class="date-card__year">1944</span>
+            <p><strong>Droit de vote des femmes.</strong> Ordonnance du 21 avril ; 25 août : libération de Paris. Premier vote des femmes en 1945.</p>
+            <span class="who">Gouvernement provisoire · Alger</span>
+          </article>
+
+          <article class="date-card">
+            <span class="date-card__year">1945</span>
+            <p><strong>Fin de la Seconde Guerre mondiale et reconstruction.</strong> 8 mai : capitulation allemande ; 26 juin : ONU ; octobre : Sécurité sociale.</p>
+            <span class="who">Victoire en Europe</span>
+          </article>
+
+          <article class="date-card">
+            <span class="date-card__year">1948</span>
+            <p><strong>Déclaration universelle des droits de l'homme (DUDH).</strong> Adoptée le 10 décembre par l'ONU.</p>
+            <span class="who">Droits fondamentaux</span>
+          </article>
+
+          <article class="date-card">
+            <span class="date-card__year">1951</span>
+            <p><strong>CECA.</strong> Communauté européenne du charbon et de l'acier : première étape de la construction européenne.</p>
+            <span class="who">6 pays fondateurs</span>
+          </article>
+
+          <article class="date-card">
+            <span class="date-card__year">1957</span>
+            <p><strong>Traité de Rome.</strong> Création de la Communauté économique européenne (CEE).</p>
+            <span class="who">Construction européenne</span>
+          </article>
+
+          <article class="date-card">
+            <span class="date-card__year">1958</span>
+            <p><strong>V<sup>e</sup> République.</strong> Constitution du 4 octobre, voulue par le général de Gaulle.</p>
+            <span class="who">Régime actuel</span>
+          </article>
+
+          <article class="date-card">
+            <span class="date-card__year">1962</span>
+            <p><strong>Élection du Président au suffrage universel direct.</strong> Référendum de 1962 ; première élection en 1965.</p>
+            <span class="who">V<sup>e</sup> République</span>
+          </article>
+
+          <article class="date-card">
+            <span class="date-card__year">1975</span>
+            <p><strong>IVG.</strong> Loi Veil du 17 janvier : dépénalisation de l'interruption volontaire de grossesse.</p>
+            <span class="who">Simone Veil</span>
+          </article>
+
+          <article class="date-card">
+            <span class="date-card__year">1981</span>
+            <p><strong>Abolition de la peine de mort.</strong> Loi du 9 octobre portée par Robert Badinter, sous François Mitterrand.</p>
+            <span class="who">Robert Badinter</span>
+          </article>
+
+          <article class="date-card">
+            <span class="date-card__year">1992</span>
+            <p><strong>Traité de Maastricht.</strong> Création de l'Union européenne et de la citoyenneté européenne (en vigueur en 1993).</p>
+            <span class="who">Union européenne</span>
+          </article>
+
+          <article class="date-card">
+            <span class="date-card__year">2002</span>
+            <p><strong>Euro.</strong> Mise en circulation des pièces et des billets (monnaie scripturale depuis 1999).</p>
+            <span class="who">Monnaie unique</span>
+          </article>
+
+          <article class="date-card">
+            <span class="date-card__year">2013</span>
+            <p><strong>Mariage pour tous.</strong> Loi du 17 mai : le mariage civil est ouvert aux couples de même sexe.</p>
+            <span class="who">Société</span>
+          </article>
+
+          <article class="date-card">
+            <span class="date-card__year">2024</span>
+            <p><strong>IVG dans la Constitution.</strong> Loi du 8 mars : la liberté de recourir à l'IVG est inscrite dans la Constitution.</p>
+            <span class="who">Droit constitutionnel</span>
+          </article>
+        </div>
+      </section>
+
+      <section class="content-col">
+        <h2>2. La frise chronologique complète</h2>
+        <p>
+          Les dates ci-dessous complètent les 21 indispensables. Elles sont classées par période pour être relues
+          rapidement avant l'examen.
+        </p>
+
+        <h3>2.1 Des origines à Napoléon</h3>
+        <table class="tufte-table">
+          <thead>
+            <tr>
+              <th>Date</th>
+              <th>Événement</th>
+              <th>À retenir</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>496</strong> (V<sup>e</sup>–VI<sup>e</sup> s.)</td>
+              <td>Baptême de Clovis</td>
+              <td><strong>Clovis</strong>, roi des Francs ; <strong>Reims</strong>, ville du sacre des rois de France.</td>
+            </tr>
+            <tr>
+              <td><strong>XVII<sup>e</sup> s.</strong></td>
+              <td>Monarchie absolue</td>
+              <td><strong>Louis XIV</strong>, « Roi-Soleil », et le château de <strong>Versailles</strong>.</td>
+            </tr>
+            <tr>
+              <td><strong>1789</strong></td>
+              <td>Révolution française</td>
+              <td><strong>14 juillet</strong> : prise de la Bastille ; <strong>26 août</strong> : DDHC. Louis XVI est guillotiné en 1793.</td>
+            </tr>
+            <tr>
+              <td><strong>1792</strong></td>
+              <td>I<sup>re</sup> République</td>
+              <td>République proclamée le <strong>21 septembre 1792</strong> ; <em>La Marseillaise</em> écrite par <strong>Rouget de Lisle</strong> à Strasbourg.</td>
+            </tr>
+            <tr>
+              <td><strong>1794</strong></td>
+              <td>Première abolition de l'esclavage</td>
+              <td>Abolition par la Convention, <strong>rétablie par Napoléon en 1802</strong>.</td>
+            </tr>
+            <tr>
+              <td><strong>1804</strong></td>
+              <td>Code civil et I<sup>er</sup> Empire</td>
+              <td><strong>Napoléon I<sup>er</sup></strong> empereur ; le Code civil unifie le droit privé français.</td>
+            </tr>
+          </tbody>
+        </table>
+
+        <h3>2.2 Le XIX<sup>e</sup> siècle</h3>
+        <table class="tufte-table">
+          <thead>
+            <tr>
+              <th>Date</th>
+              <th>Événement</th>
+              <th>À retenir</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>1848</strong></td>
+              <td>II<sup>e</sup> République</td>
+              <td>Suffrage universel masculin ; <strong>abolition définitive de l'esclavage le 27 avril</strong> (Victor Schœlcher).</td>
+            </tr>
+            <tr>
+              <td><strong>1881</strong></td>
+              <td>École gratuite</td>
+              <td>Première loi <strong>Jules Ferry</strong>.</td>
+            </tr>
+            <tr>
+              <td><strong>1882</strong></td>
+              <td>École laïque et obligatoire</td>
+              <td>Seconde loi <strong>Jules Ferry</strong>, pour les filles et les garçons.</td>
+            </tr>
+            <tr>
+              <td><strong>1889</strong></td>
+              <td>Tour Eiffel</td>
+              <td>Construite pour l'<strong>Exposition universelle</strong> de Paris.</td>
+            </tr>
+            <tr>
+              <td><strong>1901</strong></td>
+              <td>Liberté d'association</td>
+              <td>Loi du 1<sup>er</sup> juillet : associations, syndicats et partis politiques.</td>
+            </tr>
+            <tr>
+              <td><strong>1905</strong></td>
+              <td>Séparation des Églises et de l'État</td>
+              <td>Loi du <strong>9 décembre</strong>, fondement de la laïcité.</td>
+            </tr>
+          </tbody>
+        </table>
+
+        <h3>2.3 Guerres mondiales, Résistance et droits</h3>
+        <table class="tufte-table">
+          <thead>
+            <tr>
+              <th>Date</th>
+              <th>Événement</th>
+              <th>À retenir</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>1914–1918</strong></td>
+              <td>Première Guerre mondiale</td>
+              <td>Armistice le <strong>11 novembre 1918</strong>.</td>
+            </tr>
+            <tr>
+              <td><strong>1939–1945</strong></td>
+              <td>Seconde Guerre mondiale</td>
+              <td><strong>Shoah</strong> : génocide d'environ 6 millions de Juifs ; victoire en Europe le <strong>8 mai 1945</strong>.</td>
+            </tr>
+            <tr>
+              <td><strong>18 juin 1940</strong></td>
+              <td>Appel du général de Gaulle</td>
+              <td><strong>France libre</strong> ; <strong>Jean Moulin</strong> unifie la Résistance intérieure (CNR, 1943).</td>
+            </tr>
+            <tr>
+              <td><strong>21 avril 1944</strong></td>
+              <td>Droit de vote des femmes</td>
+              <td>Ordonnance signée à Alger ; premier vote aux municipales de <strong>1945</strong>.</td>
+            </tr>
+            <tr>
+              <td><strong>25 août 1944</strong></td>
+              <td>Libération de Paris</td>
+              <td>Fin de l'occupation allemande de la capitale.</td>
+            </tr>
+            <tr>
+              <td><strong>1945</strong></td>
+              <td>ONU et Sécurité sociale</td>
+              <td>Charte de San Francisco signée le <strong>26 juin</strong> (ONU) ; ordonnances d'octobre sur la <strong>Sécurité sociale</strong>.</td>
+            </tr>
+            <tr>
+              <td><strong>1948</strong></td>
+              <td>DUDH</td>
+              <td>Déclaration universelle des droits de l'homme adoptée le <strong>10 décembre</strong>.</td>
+            </tr>
+          </tbody>
+        </table>
+
+        <h3>2.4 La construction européenne</h3>
+        <table class="tufte-table">
+          <thead>
+            <tr>
+              <th>Date</th>
+              <th>Événement</th>
+              <th>À retenir</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>9 mai 1950</strong></td>
+              <td>Déclaration Schuman</td>
+              <td><strong>Journée de l'Europe</strong>, en souvenir de cette déclaration.</td>
+            </tr>
+            <tr>
+              <td><strong>1951</strong></td>
+              <td>CECA</td>
+              <td>Communauté européenne du charbon et de l'acier ; <strong>6 pays fondateurs</strong>.</td>
+            </tr>
+            <tr>
+              <td><strong>1957</strong></td>
+              <td>Traité de Rome</td>
+              <td>Création de la <strong>CEE</strong> (Communauté économique européenne).</td>
+            </tr>
+            <tr>
+              <td><strong>1992</strong></td>
+              <td>Traité de Maastricht</td>
+              <td>Création de l'<strong>Union européenne</strong> et de la citoyenneté européenne (en vigueur en 1993).</td>
+            </tr>
+            <tr>
+              <td><strong>1999</strong></td>
+              <td>Euro (monnaie scripturale)</td>
+              <td>Utilisé par les banques et les entreprises.</td>
+            </tr>
+            <tr>
+              <td><strong>2002</strong></td>
+              <td>Euro (pièces et billets)</td>
+              <td>Mise en circulation pour le grand public.</td>
+            </tr>
+            <tr>
+              <td><strong>2013</strong></td>
+              <td>Entrée de la Croatie</td>
+              <td><strong>28<sup>e</sup> État membre</strong>.</td>
+            </tr>
+            <tr>
+              <td><strong>2020</strong></td>
+              <td>Brexit</td>
+              <td>Le <strong>Royaume-Uni</strong> quitte l'UE ; retour à <strong>27 États membres</strong>.</td>
+            </tr>
+            <tr>
+              <td><strong>1<sup>er</sup> janvier 2025</strong></td>
+              <td>27 États membres</td>
+              <td>Composition actuelle de l'Union européenne.</td>
+            </tr>
+          </tbody>
+        </table>
+
+        <h3>2.5 La V<sup>e</sup> République</h3>
+        <table class="tufte-table">
+          <thead>
+            <tr>
+              <th>Date</th>
+              <th>Événement</th>
+              <th>À retenir</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>4 octobre 1958</strong></td>
+              <td>Constitution</td>
+              <td>Naissance de la <strong>V<sup>e</sup> République</strong>, voulue par de Gaulle.</td>
+            </tr>
+            <tr>
+              <td><strong>1962</strong></td>
+              <td>Référendum</td>
+              <td>Élection du Président de la République au <strong>suffrage universel direct</strong>.</td>
+            </tr>
+            <tr>
+              <td><strong>1965</strong></td>
+              <td>Première élection présidentielle au suffrage direct</td>
+              <td><strong>Charles de Gaulle</strong> est élu.</td>
+            </tr>
+            <tr>
+              <td><strong>2000</strong></td>
+              <td>Quinquennat</td>
+              <td>Mandat présidentiel ramené de 7 à <strong>5 ans</strong>.</td>
+            </tr>
+            <tr>
+              <td><strong>2008</strong></td>
+              <td>Révision constitutionnelle</td>
+              <td>Limitation à <strong>deux mandats consécutifs</strong> maximum.</td>
+            </tr>
+          </tbody>
+        </table>
+
+        <h3>2.6 Société, droits et familles</h3>
+        <table class="tufte-table">
+          <thead>
+            <tr>
+              <th>Date</th>
+              <th>Événement</th>
+              <th>À retenir</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>1975</strong></td>
+              <td>IVG</td>
+              <td>Loi <strong>Veil</strong> du 17 janvier.</td>
+            </tr>
+            <tr>
+              <td><strong>1979</strong></td>
+              <td>Parlement européen</td>
+              <td>Première élection au suffrage universel direct ; <strong>Simone Veil</strong> présidente.</td>
+            </tr>
+            <tr>
+              <td><strong>1981</strong></td>
+              <td>Abolition de la peine de mort</td>
+              <td>Loi du 9 octobre portée par <strong>Robert Badinter</strong>, sous François Mitterrand.</td>
+            </tr>
+            <tr>
+              <td><strong>1999</strong></td>
+              <td>PACS</td>
+              <td>Loi du 15 novembre 1999.</td>
+            </tr>
+            <tr>
+              <td><strong>2004</strong></td>
+              <td>Loi sur les signes religieux</td>
+              <td>Loi du <strong>15 mars</strong> : interdiction des signes ostensibles à l'école publique.</td>
+            </tr>
+            <tr>
+              <td><strong>2010</strong></td>
+              <td>Dissimulation du visage</td>
+              <td>Loi du <strong>11 octobre</strong> : interdiction dans l'espace public.</td>
+            </tr>
+            <tr>
+              <td><strong>2011</strong></td>
+              <td>Mayotte, 101<sup>e</sup> département</td>
+              <td>Le 31 mars 2011.</td>
+            </tr>
+            <tr>
+              <td><strong>2013</strong></td>
+              <td>Mariage pour tous</td>
+              <td>Loi du <strong>17 mai</strong>.</td>
+            </tr>
+            <tr>
+              <td><strong>2018</strong></td>
+              <td>Simone Veil au Panthéon</td>
+              <td>Entrée au Panthéon le <strong>1<sup>er</sup> juillet</strong>.</td>
+            </tr>
+            <tr>
+              <td><strong>2019</strong></td>
+              <td>Instruction obligatoire dès 3 ans</td>
+              <td>Loi du 26 juillet, applicable à la rentrée 2019 ; loi du 10 juillet contre les violences éducatives ordinaires.</td>
+            </tr>
+            <tr>
+              <td><strong>2021</strong></td>
+              <td>Congé paternité et Panthéon</td>
+              <td>Congé paternité de <strong>25 jours</strong> au 1<sup>er</sup> juillet ; <strong>Joséphine Baker</strong> au Panthéon le 30 novembre.</td>
+            </tr>
+            <tr>
+              <td><strong>2024</strong></td>
+              <td>IVG dans la Constitution</td>
+              <td>Loi du <strong>8 mars</strong>.</td>
+            </tr>
+            <tr>
+              <td><strong>2025</strong></td>
+              <td>Interdiction du tabac étendue</td>
+              <td>Plages, parcs, abribus et abords des écoles (été 2025).</td>
+            </tr>
+            <tr>
+              <td><strong>2026</strong></td>
+              <td>Majorité numérique</td>
+              <td>Loi du 21 juillet 2026 : réseaux sociaux interdits aux moins de <strong>15 ans</strong>.</td>
+            </tr>
+          </tbody>
+        </table>
+      </section>
+
+      <section class="content-col">
+        <h2>3. Laïcité et école : 6 dates à ne pas confondre</h2>
+        <table class="tufte-table">
+          <thead>
+            <tr>
+              <th>Date</th>
+              <th>Texte</th>
+              <th>Ce qu'il faut retenir</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>1881</strong></td>
+              <td>Loi Jules Ferry</td>
+              <td>École primaire <strong>gratuite</strong>.</td>
+            </tr>
+            <tr>
+              <td><strong>1882</strong></td>
+              <td>Loi Jules Ferry</td>
+              <td>École <strong>laïque et obligatoire</strong>.</td>
+            </tr>
+            <tr>
+              <td><strong>1905</strong></td>
+              <td>Loi du 9 décembre</td>
+              <td><strong>Séparation des Églises et de l'État</strong>.</td>
+            </tr>
+            <tr>
+              <td><strong>2004</strong></td>
+              <td>Loi du 15 mars</td>
+              <td>Interdiction des <strong>signes religieux ostensibles</strong> à l'école publique.</td>
+            </tr>
+            <tr>
+              <td><strong>2010</strong></td>
+              <td>Loi du 11 octobre</td>
+              <td>Interdiction de la <strong>dissimulation du visage</strong> dans l'espace public.</td>
+            </tr>
+            <tr>
+              <td><strong>2013</strong></td>
+              <td>Charte de la laïcité</td>
+              <td>Affichée dans les écoles publiques.</td>
+            </tr>
+          </tbody>
+        </table>
+
+        <div class="callout callout--ochre">
+          <p class="callout-title">Le réflexe « école »</p>
+          <p>
+            À l'école publique, un élève peut porter un signe religieux <strong>discret</strong> ; un signe
+            <strong>ostensible</strong> est interdit. Les enseignants, agents publics, sont soumis à une
+            <strong>stricte neutralité</strong>. À l'université, les étudiants sont des usagers majeurs : la loi de
+            2004 ne s'applique pas à eux, mais le visage doit rester découvert (loi de 2010).
+          </p>
+        </div>
+      </section>
+
+      <section class="content-col">
+        <h2>4. L'Europe en 9 dates</h2>
+        <table class="tufte-table">
+          <thead>
+            <tr>
+              <th>Date</th>
+              <th>Étape</th>
+              <th>À retenir</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>9 mai 1950</strong></td>
+              <td>Déclaration Schuman</td>
+              <td>Journée de l'Europe.</td>
+            </tr>
+            <tr>
+              <td><strong>1951</strong></td>
+              <td>CECA</td>
+              <td>Les 6 pays fondateurs : Allemagne, Belgique, France, Italie, Luxembourg, Pays-Bas.</td>
+            </tr>
+            <tr>
+              <td><strong>1957</strong></td>
+              <td>Traité de Rome</td>
+              <td>Création de la CEE.</td>
+            </tr>
+            <tr>
+              <td><strong>1992</strong></td>
+              <td>Traité de Maastricht</td>
+              <td>Union européenne et citoyenneté européenne (en vigueur en 1993).</td>
+            </tr>
+            <tr>
+              <td><strong>1999</strong></td>
+              <td>Euro scriptural</td>
+              <td>Monnaie utilisée par les banques.</td>
+            </tr>
+            <tr>
+              <td><strong>2002</strong></td>
+              <td>Euro fiduciaire</td>
+              <td>Pièces et billets pour le grand public.</td>
+            </tr>
+            <tr>
+              <td><strong>2013</strong></td>
+              <td>Croatie</td>
+              <td>28<sup>e</sup> État membre.</td>
+            </tr>
+            <tr>
+              <td><strong>2020</strong></td>
+              <td>Brexit</td>
+              <td>Le Royaume-Uni quitte l'UE ; 27 États membres.</td>
+            </tr>
+            <tr>
+              <td><strong>1<sup>er</sup> janvier 2025</strong></td>
+              <td>27 États membres</td>
+              <td>Composition actuelle de l'UE.</td>
+            </tr>
+          </tbody>
+        </table>
+      </section>
+
+      <section class="content-col">
+        <h2>5. Jours fériés et dates symboliques</h2>
+        <table class="tufte-table">
+          <thead>
+            <tr>
+              <th>Date</th>
+              <th>Signification</th>
+              <th>Statut</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>1<sup>er</sup> janvier</strong></td>
+              <td>Jour de l'an</td>
+              <td>Jour férié.</td>
+            </tr>
+            <tr>
+              <td><strong>Lundi de Pâques · Ascension · Lundi de Pentecôte</strong></td>
+              <td>Fêtes religieuses chrétiennes</td>
+              <td>Jours fériés (dates mobiles).</td>
+            </tr>
+            <tr>
+              <td><strong>1<sup>er</sup> mai</strong></td>
+              <td>Fête du Travail</td>
+              <td>Jour férié.</td>
+            </tr>
+            <tr>
+              <td><strong>8 mai</strong></td>
+              <td>Victoire de 1945</td>
+              <td>Jour férié.</td>
+            </tr>
+            <tr>
+              <td><strong>14 juillet</strong></td>
+              <td>Fête nationale</td>
+              <td>Jour férié : prise de la Bastille (1789) et Fête de la Fédération (1790).</td>
+            </tr>
+            <tr>
+              <td><strong>15 août</strong></td>
+              <td>Assomption</td>
+              <td>Jour férié.</td>
+            </tr>
+            <tr>
+              <td><strong>1<sup>er</sup> novembre</strong></td>
+              <td>Toussaint</td>
+              <td>Jour férié.</td>
+            </tr>
+            <tr>
+              <td><strong>11 novembre</strong></td>
+              <td>Armistice de 1918</td>
+              <td>Jour férié.</td>
+            </tr>
+            <tr>
+              <td><strong>25 décembre</strong></td>
+              <td>Noël</td>
+              <td>Jour férié.</td>
+            </tr>
+            <tr>
+              <td><strong>8 mars</strong></td>
+              <td>Journée internationale des droits des femmes</td>
+              <td>Date symbolique.</td>
+            </tr>
+            <tr>
+              <td><strong>9 mai</strong></td>
+              <td>Journée de l'Europe</td>
+              <td>Date symbolique (déclaration Schuman, 1950).</td>
+            </tr>
+            <tr>
+              <td><strong>21 juin</strong></td>
+              <td>Fête de la musique</td>
+              <td>Date symbolique (créée en 1982).</td>
+            </tr>
+            <tr>
+              <td><strong>3<sup>e</sup> week-end de septembre</strong></td>
+              <td>Journées européennes du patrimoine</td>
+              <td>Date symbolique.</td>
+            </tr>
+            <tr>
+              <td><strong>1<sup>er</sup> dimanche du mois</strong></td>
+              <td>De nombreux musées nationaux gratuits</td>
+              <td>Date symbolique.</td>
+            </tr>
+            <tr>
+              <td><strong>9 décembre</strong></td>
+              <td>Journée nationale de la laïcité</td>
+              <td>Date symbolique (loi de 1905).</td>
+            </tr>
+            <tr>
+              <td><strong>10 décembre</strong></td>
+              <td>Journée des droits de l'homme</td>
+              <td>Date symbolique (DUDH, 1948).</td>
+            </tr>
+          </tbody>
+        </table>
+      </section>
+
+      <section class="content-col">
+        <h2>6. Durées et mandats à ne pas confondre</h2>
+        <table class="tufte-table">
+          <thead>
+            <tr>
+              <th>Fonction ou règle</th>
+              <th>Durée</th>
+              <th>Précision</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>Président de la République</strong></td>
+              <td><strong>5 ans</strong></td>
+              <td>Quinquennat depuis 2000 ; deux mandats consécutifs maximum.</td>
+            </tr>
+            <tr>
+              <td><strong>Députés</strong></td>
+              <td><strong>5 ans</strong></td>
+              <td>Assemblée nationale.</td>
+            </tr>
+            <tr>
+              <td><strong>Sénateurs</strong></td>
+              <td><strong>6 ans</strong></td>
+              <td>Sénat renouvelé par moitié tous les 3 ans.</td>
+            </tr>
+            <tr>
+              <td><strong>Conseil municipal et maire</strong></td>
+              <td><strong>6 ans</strong></td>
+              <td>Élections municipales.</td>
+            </tr>
+            <tr>
+              <td><strong>Parlement européen</strong></td>
+              <td><strong>5 ans</strong></td>
+              <td>Élu au suffrage universel direct.</td>
+            </tr>
+            <tr>
+              <td><strong>Conseil constitutionnel</strong></td>
+              <td><strong>9 ans</strong></td>
+              <td>Trois membres nommés tous les 3 ans.</td>
+            </tr>
+            <tr>
+              <td><strong>Instruction obligatoire</strong></td>
+              <td><strong>De 3 à 16 ans</strong></td>
+              <td>Depuis 2019 ; obligation de formation de 16 à 18 ans.</td>
+            </tr>
+            <tr>
+              <td><strong>Majorité civile et électorale</strong></td>
+              <td><strong>18 ans</strong></td>
+              <td>Droit de vote.</td>
+            </tr>
+            <tr>
+              <td><strong>Majorité numérique</strong></td>
+              <td><strong>15 ans</strong></td>
+              <td>Loi de 2026 sur les réseaux sociaux.</td>
+            </tr>
+            <tr>
+              <td><strong>Durée légale du travail</strong></td>
+              <td><strong>35 heures</strong></td>
+              <td>Par semaine, pour un salarié à temps plein.</td>
+            </tr>
+          </tbody>
+        </table>
+      </section>
+
+      <section class="content-col">
+        <h2>7. Les pièges classiques</h2>
+        <ul class="trap-list">
+          <li><strong>1789 ≠ 1792 :</strong> 1789 = Révolution et DDHC ; 1792 = I<sup>re</sup> République.</li>
+          <li><strong>1794 ≠ 1848 :</strong> 1794 = première abolition de l'esclavage (rétablie en 1802) ; 1848 = abolition définitive.</li>
+          <li><strong>1944 ≠ 1945 :</strong> 1944 = droit de vote des femmes ; 1945 = premier vote et fin de la guerre.</li>
+          <li><strong>1958 ≠ 1962 :</strong> 1958 = Constitution et V<sup>e</sup> République ; 1962 = élection du Président au suffrage direct (première en 1965).</li>
+          <li><strong>1992 ≠ 2002 :</strong> 1992 = Maastricht et Union européenne ; 2002 = euro en pièces et billets.</li>
+          <li><strong>2004 ≠ 2010 :</strong> 2004 = signes religieux ostensibles à l'école ; 2010 = dissimulation du visage dans l'espace public.</li>
+          <li><strong>1975 ≠ 1981 :</strong> 1975 = IVG (Simone Veil) ; 1981 = abolition de la peine de mort (Robert Badinter).</li>
+          <li><strong>2013 ≠ 2024 :</strong> 2013 = mariage pour tous ; 2024 = IVG inscrite dans la Constitution.</li>
+          <li><strong>1881 ≠ 1882 :</strong> 1881 = gratuité de l'école ; 1882 = laïcité et obligation scolaire.</li>
+          <li><strong>1901 ≠ 1905 :</strong> 1901 = liberté d'association ; 1905 = séparation des Églises et de l'État.</li>
+        </ul>
+
+        <div class="callout callout--crimson">
+          <p class="callout-title">La règle d'or</p>
+          <p>
+            Une date doit toujours évoquer <strong>un événement + un texte ou une figure</strong>. Si vous ne pouvez
+            pas associer les trois, la date n'est pas encore mémorisée : relisez la ligne correspondante de la frise.
+          </p>
+        </div>
+      </section>
+
+      <section class="content-col screen-only">
+        <h2>8. Auto-test éclair</h2>
+        <p>Cliquez sur chaque question pour afficher la réponse. Objectif : 12/12 sans regarder la fiche.</p>
+
+        <details class="flash">
+          <summary>Que s'est-il passé le 14 juillet 1789 ?</summary>
+          <p>La prise de la Bastille, début de la Révolution française. Le 14 juillet est la fête nationale depuis 1880.</p>
+        </details>
+
+        <details class="flash">
+          <summary>En quelle année la I<sup>re</sup> République est-elle proclamée ?</summary>
+          <p>En 1792. <em>La Marseillaise</em> est écrite la même année par Rouget de Lisle.</p>
+        </details>
+
+        <details class="flash">
+          <summary>Quel texte fonde la laïcité et en quelle année ?</summary>
+          <p>La loi du 9 décembre 1905, qui sépare les Églises et l'État.</p>
+        </details>
+
+        <details class="flash">
+          <summary>En 1848, quelles sont les deux grandes conquêtes ?</summary>
+          <p>Le suffrage universel masculin et l'abolition définitive de l'esclavage (décret du 27 avril 1848, Victor Schœlcher).</p>
+        </details>
+
+        <details class="flash">
+          <summary>Que s'est-il passé le 21 avril 1944 ?</summary>
+          <p>Les femmes obtiennent le droit de vote et d'éligibilité (ordonnance signée à Alger). Elles votent pour la première fois en 1945.</p>
+        </details>
+
+        <details class="flash">
+          <summary>Quelle est la date de l'appel du général de Gaulle ?</summary>
+          <p>Le 18 juin 1940, depuis Londres. Jean Moulin unifie la Résistance intérieure au sein du CNR en 1943.</p>
+        </details>
+
+        <details class="flash">
+          <summary>En quelle année naît la V<sup>e</sup> République ?</summary>
+          <p>En 1958, avec la Constitution du 4 octobre voulue par Charles de Gaulle.</p>
+        </details>
+
+        <details class="flash">
+          <summary>Depuis quand le Président est-il élu au suffrage universel direct ?</summary>
+          <p>Depuis le référendum de 1962. La première élection au suffrage direct a lieu en 1965.</p>
+        </details>
+
+        <details class="flash">
+          <summary>Quelles lois sont associées à Simone Veil et à Robert Badinter ?</summary>
+          <p>Simone Veil : l'IVG (loi du 17 janvier 1975). Robert Badinter : l'abolition de la peine de mort (loi du 9 octobre 1981).</p>
+        </details>
+
+        <details class="flash">
+          <summary>Que crée le traité de Maastricht et en quelle année ?</summary>
+          <p>Il crée l'Union européenne et la citoyenneté européenne en 1992 (entrée en vigueur en 1993).</p>
+        </details>
+
+        <details class="flash">
+          <summary>Quand l'euro arrive-t-il en pièces et billets ?</summary>
+          <p>En 2002. L'euro existait pour les banques depuis 1999.</p>
+        </details>
+
+        <details class="flash">
+          <summary>Quelles sont les dates de 2013 et 2024 à retenir ?</summary>
+          <p>2013 : mariage pour tous (loi du 17 mai). 2024 : IVG inscrite dans la Constitution (loi du 8 mars).</p>
+        </details>
+      </section>
+    </main>
+
+    <footer class="lesson-footer content-col">
+      <span><a href="../cours-complet.html">← Retour au cours complet</a></span>
+      <span class="small-cite">
+        Sources : <a href="https://www.vie-publique.fr/" target="_blank" rel="noopener noreferrer">vie-publique.fr</a> ·
+        <a href="https://formation-civique.interieur.gouv.fr/" target="_blank" rel="noopener noreferrer">formation-civique.interieur.gouv.fr</a> ·
+        <a href="https://www.legifrance.gouv.fr/" target="_blank" rel="noopener noreferrer">Légifrance</a>
+      </span>
+    </footer>
+  </div>
+</body>
+</html>
