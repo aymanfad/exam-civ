@@ -3,6 +3,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
   <title>Manuel complet de l'examen civique — Naturalisation</title>
   <meta name="description" content="Cours complet de l'examen civique (Naturalisation) : les 5 thèmes officiels, les notions clés, les dates et les règles à connaître pour réussir le QCM de 40 questions." />
   <meta name="theme-color" id="meta-theme-color" content="#fffff8" />
@@ -1494,6 +1496,21 @@
           colorSchemeQuery.addListener(onSystemChange);
         }
       }
+    })();
+  </script>
+  <button type="button" class="back-to-top" id="back-to-top" aria-label="Retour en haut de page" title="Retour en haut">↑</button>
+  <script>
+    (function () {
+      var btn = document.getElementById("back-to-top");
+      if (!btn) return;
+      function toggle() {
+        btn.classList.toggle("is-visible", window.scrollY > 360);
+      }
+      window.addEventListener("scroll", toggle, { passive: true });
+      toggle();
+      btn.addEventListener("click", function () {
+        window.scrollTo({ top: 0, behavior: "smooth" });
+      });
     })();
   </script>
 </body>

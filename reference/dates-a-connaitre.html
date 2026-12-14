@@ -3,9 +3,45 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="theme-color" id="meta-theme-color" content="#fffff8" />
+  <script>
+    (function () {
+      var theme = "light";
+      try {
+        var stored = localStorage.getItem("exam_civ_manual_theme_v1");
+        if (stored === "dark" || stored === "light") {
+          theme = stored;
+        } else if (window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches) {
+          theme = "dark";
+        }
+      } catch (e) {}
+      document.documentElement.dataset.theme = theme;
+      var meta = document.getElementById("meta-theme-color");
+      if (meta) meta.setAttribute("content", theme === "dark" ? "#141412" : "#fffff8");
+    })();
+  </script>
   <title>Fiche mémo — Toutes les dates à connaître (examen civique)</title>
   <link rel="stylesheet" href="../assets/tufte-course.css" />
   <style>
+    html[data-theme="dark"] {
+      color-scheme: dark;
+      --bg: #141412;
+      --surface: #1f1f1b;
+      --surface-strong: #2b2b24;
+      --ink: #edeae0;
+      --ink-muted: #b6b1a4;
+      --rule: #3e3e35;
+      --navy: #9cc4e8;
+      --navy-soft: #1e2f3f;
+      --crimson: #ff9a9e;
+      --crimson-soft: #392124;
+      --emerald: #7ddba3;
+      --emerald-soft: #1e3327;
+      --ochre: #eec27a;
+      --ochre-soft: #372e18;
+    }
     /* Cartes des dates indispensables */
     .date-grid {
       display: grid;
@@ -97,7 +133,7 @@
     <nav class="course-nav">
       <span class="brand">Préparation · Examen civique</span>
       <div class="course-nav-links">
-        <a href="../cours-complet.html">Cours complet</a>
+        <a href="../index.html">← Cours complet</a>
         <a href="./reperes-histoire-france.html">Frise histoire</a>
         <a href="./plan-examen-civique.html">Plan de l'examen</a>
       </div>
@@ -958,5 +994,20 @@
       </span>
     </footer>
   </div>
+  <button type="button" class="back-to-top" id="back-to-top" aria-label="Retour en haut de page" title="Retour en haut">↑</button>
+  <script>
+    (function () {
+      var btn = document.getElementById("back-to-top");
+      if (!btn) return;
+      function toggle() {
+        btn.classList.toggle("is-visible", window.scrollY > 360);
+      }
+      window.addEventListener("scroll", toggle, { passive: true });
+      toggle();
+      btn.addEventListener("click", function () {
+        window.scrollTo({ top: 0, behavior: "smooth" });
+      });
+    })();
+  </script>
 </body>
 </html>
