@@ -1,0 +1,1500 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Manuel complet de l'examen civique — Naturalisation</title>
+  <meta name="description" content="Cours complet de l'examen civique (Naturalisation) : les 5 thèmes officiels, les notions clés, les dates et les règles à connaître pour réussir le QCM de 40 questions." />
+  <meta name="theme-color" id="meta-theme-color" content="#fffff8" />
+  <script>
+    /* Applique le thème avant le rendu pour éviter un flash clair/sombre. */
+    (function () {
+      var theme = "light";
+      try {
+        var stored = localStorage.getItem("exam_civ_manual_theme_v1");
+        if (stored === "dark" || stored === "light") {
+          theme = stored;
+        } else if (window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches) {
+          theme = "dark";
+        }
+      } catch (e) {}
+      document.documentElement.dataset.theme = theme;
+    })();
+  </script>
+  <link rel="stylesheet" href="./assets/tufte-course.css" />
+  <style>
+    .course-tools {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.6rem;
+      align-items: center;
+      margin: 0 0 1.4rem;
+      padding: 0.9rem 1rem;
+      background: var(--surface);
+      border: 1px solid var(--rule);
+      border-radius: var(--radius);
+      font-family: var(--font-sans);
+    }
+
+    .course-tools input[type="search"] {
+      flex: 1 1 240px;
+      font-family: var(--font-sans);
+      font-size: 0.92rem;
+      padding: 0.5rem 0.75rem;
+      border: 1px solid var(--rule);
+      border-radius: 4px;
+      background: #fff;
+      color: var(--ink);
+    }
+
+    .hub-sublinks {
+      margin: 0.35rem 0 0.75rem 0.35rem;
+      padding-left: 0.7rem;
+      border-left: 2px solid var(--rule);
+      display: grid;
+      gap: 0.25rem;
+      font-size: 0.8rem;
+    }
+
+    .hub-sublinks a {
+      color: var(--ink-muted);
+      text-decoration: none;
+    }
+
+    .hub-sublinks a:hover {
+      color: var(--navy);
+      text-decoration: underline;
+    }
+
+    .chapter-banner {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 0.5rem 1rem;
+      padding-bottom: 0.5rem;
+      margin: 0 0 1.1rem;
+      border-bottom: 2px solid var(--navy);
+    }
+
+    .chapter-banner h2 {
+      margin: 0;
+      padding: 0;
+      border: 0;
+      color: var(--navy);
+      font-size: 1.55rem;
+    }
+
+    .hub-topic-card {
+      scroll-margin-top: 1.25rem;
+    }
+
+    .hub-topic-card.is-hidden-search {
+      display: none;
+    }
+
+    .hub-keybox {
+      font-family: var(--font-sans);
+      font-size: 0.88rem;
+      padding: 0.65rem 0.85rem;
+      margin-top: 0.75rem;
+      border-radius: 4px;
+      background: var(--navy-soft);
+      color: var(--navy);
+      border-left: 3px solid var(--navy);
+    }
+
+    .hub-quote {
+      margin: 0.75rem 0;
+      padding: 0.65rem 1rem;
+      background: var(--surface);
+      border-left: 3px solid var(--crimson);
+      font-style: italic;
+      font-size: 0.98rem;
+    }
+
+    .search-status {
+      font-family: var(--font-sans);
+      font-size: 0.85rem;
+      color: var(--ink-muted);
+      margin-bottom: 1rem;
+    }
+
+    .skip-link {
+      position: absolute;
+      left: -9999px;
+      top: 0;
+      z-index: 100;
+      padding: 0.6rem 1rem;
+      background: var(--navy);
+      color: #fff;
+      font-family: var(--font-sans);
+      font-size: 0.9rem;
+      border-radius: 0 0 var(--radius) 0;
+      text-decoration: none;
+    }
+
+    .skip-link:focus {
+      left: 0;
+    }
+
+    a:focus-visible,
+    button:focus-visible,
+    input:focus-visible,
+    summary:focus-visible {
+      outline: 2px solid var(--navy);
+      outline-offset: 2px;
+    }
+
+    .quick-facts {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+      gap: 0.6rem;
+      margin: 0 0 1.2rem;
+      font-family: var(--font-sans);
+    }
+
+    .quick-fact {
+      display: block;
+      padding: 0.65rem 0.75rem;
+      background: var(--surface);
+      border: 1px solid var(--rule);
+      border-radius: var(--radius);
+      color: inherit;
+      text-decoration: none;
+    }
+
+    .quick-fact strong {
+      display: block;
+      color: var(--navy);
+      font-size: 1.02rem;
+      line-height: 1.3;
+    }
+
+    .quick-fact span {
+      display: block;
+      margin-top: 0.15rem;
+      color: var(--ink-muted);
+      font-size: 0.76rem;
+      line-height: 1.4;
+    }
+
+    a.quick-fact:hover {
+      border-color: var(--navy);
+      text-decoration: none;
+    }
+
+    .search-hint {
+      font-size: 0.78rem;
+      color: var(--ink-muted);
+      white-space: nowrap;
+    }
+
+    kbd {
+      display: inline-block;
+      padding: 0.05rem 0.35rem;
+      border: 1px solid var(--rule);
+      border-bottom-width: 2px;
+      border-radius: 3px;
+      background: #fff;
+      font-family: var(--font-sans);
+      font-size: 0.78em;
+      color: var(--ink);
+    }
+
+    /* Mode clair / sombre (cette page uniquement) */
+    :root {
+      color-scheme: light;
+      --card-bg: #fff;
+      --btn-bg: #1b3b5f;
+      --btn-border: #1b3b5f;
+    }
+
+    html[data-theme="dark"] {
+      color-scheme: dark;
+      --bg: #141412;
+      --surface: #1f1f1b;
+      --surface-strong: #2b2b24;
+      --ink: #edeae0;
+      --ink-muted: #b6b1a4;
+      --rule: #3e3e35;
+      --navy: #9cc4e8;
+      --navy-soft: #1e2f3f;
+      --crimson: #ff9a9e;
+      --crimson-soft: #392124;
+      --emerald: #7ddba3;
+      --emerald-soft: #1e3327;
+      --ochre: #eec27a;
+      --ochre-soft: #372e18;
+      --violet: #c9a8f5;
+      --card-bg: #1e1e19;
+      --btn-bg: #2e5f86;
+      --btn-border: #7fb0d9;
+    }
+
+    html[data-theme="dark"] .hub-topic-card,
+    html[data-theme="dark"] .hub-nav-btn,
+    html[data-theme="dark"] kbd,
+    html[data-theme="dark"] .course-tools input[type="search"] {
+      background: var(--card-bg);
+    }
+
+    html[data-theme="dark"] .course-tools input[type="search"] {
+      color: var(--ink);
+      border-color: var(--rule);
+    }
+
+    html[data-theme="dark"] .btn {
+      background: var(--btn-bg);
+      border-color: var(--btn-border);
+      color: #fff;
+    }
+
+    html[data-theme="dark"] .btn--ghost {
+      background: transparent;
+      border-color: var(--navy);
+      color: var(--navy);
+    }
+
+    html[data-theme="dark"] .btn--ok {
+      background: var(--emerald-soft);
+      border-color: var(--emerald);
+      color: var(--emerald);
+    }
+
+    html[data-theme="dark"] .hub-nav-btn.is-active {
+      background: var(--btn-bg);
+      border-color: var(--btn-border);
+      color: #fff;
+    }
+
+    html[data-theme="dark"] .skip-link {
+      background: var(--btn-bg);
+      color: #fff;
+    }
+
+    html[data-theme="dark"] .pill--accent {
+      border-color: #35536e;
+    }
+
+    html[data-theme="dark"] .pill--target {
+      border-color: #6f353a;
+    }
+
+    html[data-theme="dark"] ::selection {
+      background: #2e5f86;
+      color: #fff;
+    }
+
+    /* Titres colorés en mode sombre : un accent par thème, jamais blanc cassé */
+    html[data-theme="dark"] h1 {
+      color: var(--ochre);
+    }
+
+    html[data-theme="dark"] .hub-sidebar h2 {
+      color: var(--navy);
+    }
+
+    html[data-theme="dark"] [data-theme-panel="1"] { --panel-accent: var(--crimson); }
+    html[data-theme="dark"] [data-theme-panel="2"] { --panel-accent: var(--navy); }
+    html[data-theme="dark"] [data-theme-panel="3"] { --panel-accent: var(--emerald); }
+    html[data-theme="dark"] [data-theme-panel="4"] { --panel-accent: var(--ochre); }
+    html[data-theme="dark"] [data-theme-panel="5"] { --panel-accent: var(--violet); }
+
+    html[data-theme="dark"] [data-theme-panel] .chapter-banner {
+      border-bottom-color: var(--panel-accent, var(--navy));
+    }
+
+    html[data-theme="dark"] [data-theme-panel] .chapter-banner h2,
+    html[data-theme="dark"] [data-theme-panel] .hub-topic-card h3 {
+      color: var(--panel-accent, var(--navy));
+    }
+
+    html[data-theme="dark"] [data-theme-panel] .hub-topic-card {
+      border-left: 3px solid var(--panel-accent, var(--navy));
+    }
+
+    html[data-theme="dark"] [data-theme-panel] .hub-topic-card li > strong:first-child,
+    html[data-theme="dark"] [data-theme-panel] .hub-topic-card li > em:first-child,
+    html[data-theme="dark"] [data-theme-panel] .hub-topic-card td > strong:first-child {
+      color: var(--panel-accent, var(--navy));
+    }
+
+    .course-nav-links {
+      align-items: center;
+    }
+
+    .theme-toggle {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.45rem;
+      padding: 0.38rem 0.8rem;
+      border: 1px solid var(--rule);
+      border-radius: 999px;
+      background: var(--surface);
+      color: var(--navy);
+      font-family: var(--font-sans);
+      font-size: 0.85rem;
+      font-weight: 600;
+      line-height: 1.2;
+      white-space: nowrap;
+      cursor: pointer;
+    }
+
+    .theme-toggle:hover {
+      border-color: var(--navy);
+    }
+
+    .theme-toggle svg {
+      width: 1rem;
+      height: 1rem;
+      flex: 0 0 auto;
+    }
+
+    .theme-toggle .icon-sun {
+      display: none;
+    }
+
+    html[data-theme="dark"] .theme-toggle .icon-sun {
+      display: block;
+    }
+
+    html[data-theme="dark"] .theme-toggle .icon-moon {
+      display: none;
+    }
+
+    html.theme-transition *,
+    html.theme-transition *::before,
+    html.theme-transition *::after {
+      transition: background-color 0.2s ease, border-color 0.2s ease, color 0.2s ease, fill 0.2s ease, stroke 0.2s ease !important;
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html.theme-transition *,
+      html.theme-transition *::before,
+      html.theme-transition *::after {
+        transition: none !important;
+      }
+    }
+
+    @media print {
+      :root,
+      html[data-theme="dark"] {
+        color-scheme: light;
+        --bg: #fffff8;
+        --surface: #f7f5ec;
+        --surface-strong: #efebdc;
+        --ink: #171717;
+        --ink-muted: #55524b;
+        --rule: #d9d3c3;
+        --navy: #1b3b5f;
+        --navy-soft: #eef3f8;
+        --crimson: #9b2226;
+        --crimson-soft: #fbeeee;
+        --emerald: #1f6b45;
+        --emerald-soft: #ebf6ef;
+        --ochre: #8a5a00;
+        --ochre-soft: #fcf5e3;
+        --card-bg: #fff;
+        --btn-bg: #1b3b5f;
+        --btn-border: #1b3b5f;
+      }
+
+      .hub-topic-card {
+        background: #fff;
+        border-left: 1px solid var(--rule);
+      }
+
+      h1,
+      [data-theme-panel] .chapter-banner h2,
+      [data-theme-panel] .hub-topic-card h3 {
+        color: var(--ink);
+      }
+
+      [data-theme-panel] .hub-topic-card li > strong:first-child,
+      [data-theme-panel] .hub-topic-card li > em:first-child,
+      [data-theme-panel] .hub-topic-card td > strong:first-child {
+        color: var(--ink);
+      }
+
+      .hub-sidebar,
+      .course-tools,
+      .hub-done-bar,
+      .quick-facts,
+      .search-hint,
+      .skip-link,
+      .theme-toggle {
+        display: none !important;
+      }
+
+      .hub-layout {
+        display: block !important;
+      }
+
+      .hub-topic-card {
+        break-inside: avoid;
+      }
+
+      .hub-theme-panel {
+        display: block !important;
+        page-break-before: always;
+      }
+
+      .hub-theme-panel:first-child {
+        page-break-before: auto;
+      }
+    }
+  </style>
+  <noscript>
+    <style>
+      .hub-theme-panel { display: block !important; }
+      .hub-sidebar,
+      .course-tools,
+      .hub-done-bar,
+      .theme-toggle { display: none !important; }
+    </style>
+  </noscript>
+</head>
+<body>
+  <a class="skip-link" href="#contenu">Aller au contenu</a>
+  <div class="page-shell">
+    <nav class="course-nav">
+      <span class="brand">Culture civique · Manuel complet (Naturalisation)</span>
+      <div class="course-nav-links">
+        <a href="./reference/plan-examen-civique.html">Barème (40 Q)</a>
+        <a href="./reference/dates-a-connaitre.html">Toutes les dates</a>
+        <a href="./reference/entraineur-260-questions.html">Entraîneur 260 Q</a>
+        <a href="./lessons/0007-examen-blanc-40-questions.html">Examen blanc (40 Q)</a>
+        <button type="button" class="theme-toggle" id="btn-theme-toggle" aria-pressed="false" aria-label="Activer le mode sombre">
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79Z" /></svg>
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="4" /><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41" /></svg>
+          <span class="theme-toggle__label">Mode sombre</span>
+        </button>
+      </div>
+    </nav>
+
+    <header class="content-col">
+      <div class="meta-pills">
+        <span class="pill pill--accent">Cours intégral · Niveau Naturalisation</span>
+        <span class="pill">5 thèmes officiels · À jour décembre 2026</span>
+        <span class="pill">Couvre 100 % des 260 questions officielles</span>
+      </div>
+      <h1>Manuel complet de l'examen civique</h1>
+      <p class="lesson-subtitle">
+        Tout le programme officiel expliqué de façon claire, structurée et complète — sans quiz, uniquement pour lire, comprendre et réviser sereinement.
+      </p>
+    </header>
+
+    <div class="content-col quick-facts" role="group" aria-label="Repères express de l'examen">
+      <div class="quick-fact">
+        <strong>40 questions</strong>
+        <span>45 minutes · QCM numérique</span>
+      </div>
+      <div class="quick-fact">
+        <strong>32 / 40</strong>
+        <span>Seuil de réussite (80 %)</span>
+      </div>
+      <div class="quick-fact">
+        <strong>5 thèmes</strong>
+        <span>28 connaissances + 12 mises en situation</span>
+      </div>
+      <div class="quick-fact">
+        <strong>27 États</strong>
+        <span>Dans l'Union européenne</span>
+      </div>
+      <div class="quick-fact">
+        <strong>101 départements</strong>
+        <span>96 en métropole + 5 DROM</span>
+      </div>
+      <a class="quick-fact" href="./reference/dates-a-connaitre.html">
+        <strong>Toutes les dates</strong>
+        <span>Fiche mémo chronologique →</span>
+      </a>
+    </div>
+
+    <div class="content-col">
+      <div class="callout callout--emerald">
+        <p class="callout-title">Comment utiliser ce manuel</p>
+        <p>
+          Naviguez par thème avec le sommaire, utilisez la recherche (touche <kbd>/</kbd>) pour retrouver un point précis,
+          basculez en mode clair ou sombre avec le bouton en haut de page, puis marquez chaque thème comme relu pour suivre votre progression. Le cours reste volontairement sans quiz :
+          l'entraînement se fait dans l'<a href="./reference/entraineur-260-questions.html">entraîneur des 260 questions</a>.
+        </p>
+      </div>
+    </div>
+
+    <div class="hub-layout">
+      <aside class="hub-sidebar">
+        <h2>Sommaire des 5 thèmes</h2>
+        <div class="hub-nav-list">
+          <button type="button" class="hub-nav-btn is-active" data-theme-tab="1" id="tab-1" aria-controls="panel-1" aria-pressed="true">
+            <span>1. Principes &amp; valeurs</span>
+            <span class="hub-nav-count">11/40</span>
+          </button>
+          <div class="hub-sublinks">
+            <a href="#t1-constitution" data-jump-theme="1">Constitution &amp; République</a>
+            <a href="#t1-devise" data-jump-theme="1">Liberté, Égalité, Fraternité</a>
+            <a href="#t1-symboles" data-jump-theme="1">Symboles &amp; Marseillaise</a>
+            <a href="#t1-laicite" data-jump-theme="1">Laïcité (1905, 2004, 2010)</a>
+          </div>
+
+          <button type="button" class="hub-nav-btn" data-theme-tab="2" id="tab-2" aria-controls="panel-2" aria-pressed="false">
+            <span>2. Institutions &amp; UE</span>
+            <span class="hub-nav-count">6/40</span>
+          </button>
+          <div class="hub-sublinks">
+            <a href="#t2-pouvoirs" data-jump-theme="2">État de droit &amp; 3 pouvoirs</a>
+            <a href="#t2-ve-republique" data-jump-theme="2">Président, Gouvernement, Parlement</a>
+            <a href="#t2-elections" data-jump-theme="2">Vote, élections &amp; partis</a>
+            <a href="#t2-territoire" data-jump-theme="2">Commune, Département, Région</a>
+            <a href="#t2-ue" data-jump-theme="2">Union européenne</a>
+          </div>
+
+          <button type="button" class="hub-nav-btn" data-theme-tab="3" id="tab-3" aria-controls="panel-3" aria-pressed="false">
+            <span>3. Droits &amp; devoirs</span>
+            <span class="hub-nav-count">11/40</span>
+          </button>
+          <div class="hub-sublinks">
+            <a href="#t3-droits" data-jump-theme="3">Textes fondateurs &amp; libertés</a>
+            <a href="#t3-justice" data-jump-theme="3">Justice, infractions &amp; lois 2025–2026</a>
+            <a href="#t3-devoirs" data-jump-theme="3">Devoirs, secours &amp; juré d'assises</a>
+          </div>
+
+          <button type="button" class="hub-nav-btn" data-theme-tab="4" id="tab-4" aria-controls="panel-4" aria-pressed="false">
+            <span>4. Histoire, géo &amp; culture</span>
+            <span class="hub-nav-count">8/40</span>
+          </button>
+          <div class="hub-sublinks">
+            <a href="#t4-histoire" data-jump-theme="4">Frise complète de l'Histoire</a>
+            <a href="#t4-geographie" data-jump-theme="4">Territoire, Outre-mer &amp; villes</a>
+            <a href="#t4-culture" data-jump-theme="4">Patrimoine, arts &amp; figures</a>
+          </div>
+
+          <button type="button" class="hub-nav-btn" data-theme-tab="5" id="tab-5" aria-controls="panel-5" aria-pressed="false">
+            <span>5. Vivre en société</span>
+            <span class="hub-nav-count">4/40</span>
+          </button>
+          <div class="hub-sublinks">
+            <a href="#t5-quotidien" data-jump-theme="5">Urgences, état civil &amp; logement</a>
+            <a href="#t5-sante" data-jump-theme="5">Santé, CPAM &amp; mutuelle</a>
+            <a href="#t5-travail" data-jump-theme="5">Travail, prud'hommes &amp; congés</a>
+            <a href="#t5-ecole" data-jump-theme="5">Autorité parentale &amp; école</a>
+          </div>
+        </div>
+
+        <div class="fc-stats-bar" id="hub-progress-text" style="margin-bottom: 0.45rem;" aria-live="polite">
+          Lecture : <strong>0 / 5</strong> thèmes relus
+        </div>
+        <div class="fc-progress-track" style="margin-bottom: 1rem;">
+          <div class="fc-progress-ok" id="hub-progress-bar" style="width: 0%;" role="progressbar" aria-valuemin="0" aria-valuemax="5" aria-valuenow="0" aria-label="Progression de lecture"></div>
+        </div>
+
+        <div style="display: grid; gap: 0.45rem;">
+          <button type="button" class="btn btn--ghost" id="btn-toggle-all" style="justify-content: center;" aria-pressed="false">Afficher les 5 thèmes d'un coup</button>
+          <button type="button" class="btn btn--ghost" onclick="window.print()" style="justify-content: center;">Imprimer / PDF</button>
+          <a class="btn" style="justify-content: center; text-decoration: none;" href="./reference/entraineur-260-questions.html">Pratiquer les 260 Q →</a>
+        </div>
+      </aside>
+
+      <main id="contenu" tabindex="-1">
+        <div class="course-tools">
+          <input type="search" id="course-search" placeholder="Rechercher (ex : laicite, schoelcher, 1905, Mayotte…)" aria-label="Rechercher dans tout le cours" autocomplete="off" />
+          <button type="button" class="btn btn--ghost" id="btn-clear-search">Effacer</button>
+          <span class="search-hint" aria-hidden="true">Touche <kbd>/</kbd></span>
+        </div>
+        <div class="search-status" id="search-status" aria-live="polite"></div>
+
+        <!-- ==================== THÈME 1 ==================== -->
+        <section class="hub-theme-panel is-active" data-theme-panel="1" id="panel-1" aria-labelledby="tab-1">
+          <div class="chapter-banner">
+            <h2>1. Principes et valeurs de la République française</h2>
+            <span class="pill pill--target">11 questions / 40 (3 symboles · 2 laïcité · 6 mises en situation)</span>
+          </div>
+
+          <div class="hub-card-grid">
+            <article id="t1-constitution" class="hub-topic-card">
+              <h3>1.1 Les fondements constitutionnels (Constitution du 4 octobre 1958)</h3>
+              <p>
+                La France est une <strong>République démocratique</strong> régie par la Constitution de la Ve République, adoptée par référendum le 28 septembre 1958 et promulguée le <strong>4 octobre 1958</strong>.
+              </p>
+              <div class="hub-quote">
+                <strong>Article 1er :</strong> « La France est une République <strong>indivisible, laïque, démocratique et sociale</strong>. Elle assure l'égalité devant la loi de tous les citoyens sans distinction d'origine, de race ou de religion. Elle respecte toutes les croyances. Son organisation est décentralisée. »
+              </div>
+              <ul>
+                <li><strong>Indivisible :</strong> le peuple français forme un tout unique ; la même loi s'applique sur l'ensemble du territoire (métropole et outre-mer).</li>
+                <li><strong>Laïque :</strong> séparation des Églises et de l'État, neutralité des pouvoirs publics, liberté de conscience.</li>
+                <li><strong>Démocratique :</strong> la souveraineté appartient au peuple (« gouvernement du peuple, par le peuple et pour le peuple »), qui s'exprime par le suffrage universel.</li>
+                <li><strong>Sociale :</strong> la solidarité nationale protège les citoyens contre les grands risques de la vie (maladie, vieillesse, chômage, famille). La <strong>Sécurité sociale</strong> a été créée par les <strong>ordonnances d'octobre 1945</strong>.</li>
+                <li><strong>Langue de la République (art. 2) :</strong> <strong>le français</strong>. C'est la langue officielle de l'administration, de la justice, de l'enseignement et des actes publics.</li>
+              </ul>
+            </article>
+
+            <article id="t1-devise" class="hub-topic-card">
+              <h3>1.2 La devise : « Liberté, Égalité, Fraternité »</h3>
+              <p>
+                Inscrite à l'article 2 de la Constitution, la devise figure sur les <strong>frontons et portes des institutions publiques</strong> (mairies, écoles, tribunaux…).
+              </p>
+              <ul>
+                <li><strong>La Liberté :</strong> pouvoir agir sans contrainte, tant que l'on respecte la loi et les droits d'autrui.
+                  <ul>
+                    <li><em>Liberté d'expression :</em> droit d'exprimer librement ses opinions, y compris sur les <strong>réseaux sociaux</strong>, mais encadré par la loi (art. 11 DDHC) : l'<strong>injure</strong>, la <strong>diffamation</strong>, l'<strong>appel à la haine</strong> et le <strong>harcèlement en ligne</strong> sont pénalement punis.</li>
+                    <li><em>Liberté d'association (loi de 1901) :</em> droit de créer ou de rejoindre librement une association (ONG, parti politique, syndicat, club sportif…) sans contrainte.</li>
+                    <li><em>Liberté de conscience et de religion :</em> droit de croire, de <strong>ne croire en aucun dieu (athéisme)</strong> et de <strong>changer librement de religion</strong>.</li>
+                  </ul>
+                </li>
+                <li><strong>L'Égalité :</strong> « La loi doit être la même pour tous » (art. 6 de la DDHC de 1789).
+                  <ul>
+                    <li>Égalité entre les <strong>femmes et les hommes</strong> (aucun métier ne peut être réservé aux hommes ; égal accès aux mandats électoraux et responsabilités).</li>
+                    <li>Lors d'un <strong>entretien d'embauche</strong>, l'employeur ne peut demander que des informations ayant un lien direct et nécessaire avec l'emploi (qualification, diplômes, expérience) — jamais l'origine, la religion, la grossesse ou la vie privée.</li>
+                    <li>Interdiction stricte des discriminations, du racisme et de l'<strong>antisémitisme</strong> (haine ou préjugés contre les Juifs).</li>
+                  </ul>
+                </li>
+                <li><strong>La Fraternité :</strong> solidarité et entraide entre les citoyens qui forment une même communauté nationale. Elle se traduit concrètement par le <strong>paiement des impôts</strong> : déclarer ses revenus est <strong>obligatoire</strong>, et les impôts financent les services publics (écoles, hôpitaux, police, justice, routes…) selon les moyens de chacun (art. 13 DDHC).</li>
+              </ul>
+            </article>
+
+            <article id="t1-symboles" class="hub-topic-card">
+              <h3>1.3 Les symboles et emblèmes de la République</h3>
+              <table class="tufte-table">
+                <thead>
+                  <tr>
+                    <th>Symbole / Emblème</th>
+                    <th>Origine, signification et usage</th>
+                    <th>Statut</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td><strong>Drapeau tricolore</strong></td>
+                    <td>Bleu, blanc, rouge (été 1789 : bleu et rouge de Paris encadrant le blanc royal). <strong>Outrager ou brûler publiquement le drapeau est interdit</strong> : jusqu'à <strong>7 500 € d'amende</strong> en manifestation (art. 433-5-1 Code pénal) et 1 500 € pour destruction en public.</td>
+                    <td>Art. 2 Constitution</td>
+                  </tr>
+                  <tr>
+                    <td><strong>La Marseillaise</strong></td>
+                    <td>Hymne national, écrit par l'officier <strong>Rouget de Lisle en 1792</strong> à Strasbourg pour l'armée du Rhin.<br /><em>Paroles :</em> « Allons enfants de la patrie, <strong>le jour de gloire est arrivé ! Contre nous de la tyrannie, l'étendard sanglant est levé…</strong> » · <em>Refrain :</em> « <strong>Aux armes, citoyens, formez vos bataillons, marchons, marchons ! Qu'un sang impur abreuve nos sillons !</strong> »</td>
+                    <td>Art. 2 Constitution</td>
+                  </tr>
+                  <tr>
+                    <td><strong>La devise</strong></td>
+                    <td>« Liberté, Égalité, Fraternité », affichée sur les édifices publics (mairies, écoles).</td>
+                    <td>Art. 2 Constitution</td>
+                  </tr>
+                  <tr>
+                    <td><strong>Marianne</strong></td>
+                    <td>Allégorie féminine de la République, coiffée d'un <strong>bonnet phrygien</strong> (symbole de liberté). On la trouve dans les <strong>mairies</strong> (buste), sur les <strong>documents officiels</strong>, les <strong>timbres postaux</strong> et certaines <strong>pièces françaises en euro</strong>.</td>
+                    <td>Symbole républicain (hors art. 2)</td>
+                  </tr>
+                  <tr>
+                    <td><strong>Le 14 Juillet</strong></td>
+                    <td>Fête nationale (loi de 1880), commémorant la <strong>prise de la Bastille (14 juillet 1789)</strong> et la <strong>Fête de la Fédération (14 juillet 1790)</strong>. Traditionnellement célébrée par un <strong>défilé militaire sur les Champs-Élysées</strong>.</td>
+                    <td>Loi de 1880 (hors art. 2)</td>
+                  </tr>
+                  <tr>
+                    <td><strong>Le coq &amp; le faisceau de licteur</strong></td>
+                    <td>Emblèmes traditionnels (non officiels constitutionnellement). Le <strong>coq gaulois</strong> figure notamment sur les maillots de l'équipe de France ; le Grand Sceau authentifie certains actes d'État.</td>
+                    <td>Emblèmes traditionnels</td>
+                  </tr>
+                </tbody>
+              </table>
+            </article>
+
+            <article id="t1-laicite" class="hub-topic-card">
+              <h3>1.4 La laïcité : texte fondateur et application concrète</h3>
+              <p>
+                Le texte fondateur de la laïcité est la <strong>loi du 9 décembre 1905</strong> concernant la <strong>séparation des Églises et de l'État</strong>.
+                La <strong>Journée nationale de la laïcité</strong> est célébrée officiellement chaque <strong>9 décembre</strong>.
+              </p>
+              <ul>
+                <li><strong>Article 1er (loi de 1905) :</strong> la République assure la <strong>liberté de conscience</strong> et garantit le <strong>libre exercice des cultes</strong>.</li>
+                <li><strong>Article 2 (loi de 1905) :</strong> « La République <strong>ne reconnaît, ne salarie ni ne subventionne aucun culte</strong>. » L'État peut financer des associations, des services publics ou des entreprises, mais <strong>jamais un culte</strong>.</li>
+                <li><strong>Charte de la laïcité à l'école (affichée depuis 2013) :</strong> rappelle la neutralité, la liberté de conscience, l'égalité filles-garçons et le refus de toute pression religieuse ou prosélytisme.</li>
+              </ul>
+
+              <table class="tufte-table">
+                <thead>
+                  <tr>
+                    <th>Personne &amp; lieu</th>
+                    <th>Port d'un signe religieux</th>
+                    <th>Règle précise à appliquer en mise en situation</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td><strong>Agent public</strong> (mairie, préfecture, hôpital public, enseignant, policier)</td>
+                    <td><span class="badge-no">Strictement interdit</span></td>
+                    <td>Devoir absolu de neutralité dans l'exercice des fonctions : aucun signe (même discret) ne doit manifester une conviction religieuse, afin de traiter tous les usagers à égalité.</td>
+                  </tr>
+                  <tr>
+                    <td><strong>Élève</strong> (école, collège, lycée public)</td>
+                    <td><span class="badge-no">Ostensible interdit</span></td>
+                    <td><strong>Loi du 15 mars 2004 :</strong> les signes ou tenues manifestant ostensiblement une religion (voile, kippa, grande croix…) sont interdits. Seul un <strong>signe discret</strong> (petite croix, médaille, petite main de Fatma) est toléré.</td>
+                  </tr>
+                  <tr>
+                    <td><strong>Étudiant majeur à l'université publique</strong></td>
+                    <td><span class="badge-ok">Autorisé</span></td>
+                    <td>Usager majeur du service public : liberté d'expression et de religion, sans prosélytisme ni perturbation des cours, et visage découvert.</td>
+                  </tr>
+                  <tr>
+                    <td><strong>Usager / citoyen</strong> (mairie, hôpital, rue, transports)</td>
+                    <td><span class="badge-ok">Autorisé</span></td>
+                    <td>Peut porter un signe religieux (faire ses démarches en mairie : état civil, papiers, listes électorales, école). <strong>Deux limites :</strong> pas de dissimulation du visage (<strong>loi du 11 octobre 2010</strong>, amende 150 €) et interdiction d'exiger une adaptation du service (ex. refuser un médecin selon son sexe).</td>
+                  </tr>
+                  <tr>
+                    <td><strong>Salarié en entreprise privée</strong></td>
+                    <td><span class="badge-cond">Encadrable</span></td>
+                    <td>Liberté religieuse par défaut ; l'employeur peut prévoir une <strong>clause de neutralité générale</strong> dans le règlement intérieur si elle est justifiée par la tâche (contact client, sécurité, hygiène) et proportionnée.</td>
+                  </tr>
+                </tbody>
+              </table>
+            </article>
+          </div>
+
+          <div class="hub-done-bar">
+            <span>Fin du <strong>Thème 1</strong></span>
+            <button type="button" class="btn btn--ok hub-mark-btn" data-mark-theme="1">Marquer le Thème 1 comme relu ✓</button>
+          </div>
+        </section>
+
+        <!-- ==================== THÈME 2 ==================== -->
+        <section class="hub-theme-panel" data-theme-panel="2" id="panel-2" aria-labelledby="tab-2">
+          <div class="chapter-banner">
+            <h2>2. Système institutionnel et politique</h2>
+            <span class="pill pill--target">6 questions / 40 (3 démocratie/vote · 2 République · 1 UE)</span>
+          </div>
+
+          <div class="hub-card-grid">
+            <article id="t2-pouvoirs" class="hub-topic-card">
+              <h3>2.1 Souveraineté nationale, État de droit et séparation des pouvoirs</h3>
+              <ul>
+                <li><strong>Souveraineté nationale :</strong> appartient au <strong>peuple</strong>, qui l'exerce par ses représentants élus et par la voie du <strong>référendum</strong>.</li>
+                <li><strong>État de droit :</strong> garantie que toutes les autorités publiques (y compris l'État et les ministres) agissent dans les limites fixées par la loi. <strong>Nul n'est censé ignorer la loi</strong> et personne n'a le droit de ne pas la respecter.</li>
+                <li><strong>Séparation des trois pouvoirs :</strong>
+                  <ul>
+                    <li><strong>Pouvoir exécutif :</strong> Président de la République et Gouvernement (proposent et font exécuter les lois, conduisent la politique nationale).</li>
+                    <li><strong>Pouvoir législatif :</strong> le <strong>Parlement</strong> (Assemblée nationale + Sénat), qui vote les lois et contrôle le Gouvernement.</li>
+                    <li><strong>Pouvoir judiciaire :</strong> les <strong>juges et tribunaux</strong> indépendants, qui appliquent la loi et sanctionnent les infractions (ex. l'auteur d'un vol est jugé au <strong>tribunal correctionnel</strong>).</li>
+                  </ul>
+                </li>
+              </ul>
+            </article>
+
+            <article id="t2-ve-republique" class="hub-topic-card">
+              <h3>2.2 Les grandes institutions de la Ve République</h3>
+              <table class="tufte-table">
+                <thead>
+                  <tr>
+                    <th>Institution</th>
+                    <th>Désignation &amp; mandat</th>
+                    <th>Pouvoirs et règles constitutionnelles clés</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td><strong>Président de la République</strong></td>
+                    <td>Suffrage universel direct · <strong>5 ans</strong> (quinquennat depuis 2000 ; max <strong>2 mandats consécutifs</strong>)</td>
+                    <td>Chef de l'État et chef des armées, garant de la Constitution et de l'indépendance nationale (art. 5), réside à l'Élysée. Nomme le Premier ministre (art. 8), préside le Conseil des ministres, peut dissoudre l'Assemblée nationale. <strong>Candidature :</strong> nationalité française, ≥ 18 ans, électeur + <strong>500 parrainages d'élus</strong>. <strong>Intérim en cas de décès (art. 7) :</strong> assuré par le <strong>Président du Sénat</strong>.</td>
+                  </tr>
+                  <tr>
+                    <td><strong>Premier ministre &amp; Gouvernement</strong></td>
+                    <td>Nommé par le Président</td>
+                    <td>Le Premier ministre dirige l'action du Gouvernement (les ministres), assure l'exécution des lois et dispose de l'administration. Le Gouvernement est responsable devant l'Assemblée nationale.</td>
+                  </tr>
+                  <tr>
+                    <td><strong>Assemblée nationale</strong></td>
+                    <td><strong>577 députés</strong> · Suffrage universel direct (scrutin majoritaire à 2 tours) · <strong>5 ans</strong></td>
+                    <td>Vote la loi, contrôle le Gouvernement (peut le renverser par motion de censure). En cas de désaccord persistant avec le Sénat après commission mixte paritaire, le Gouvernement peut donner le <strong>dernier mot à l'Assemblée nationale</strong>.</td>
+                  </tr>
+                  <tr>
+                    <td><strong>Sénat</strong></td>
+                    <td><strong>348 sénateurs</strong> · Suffrage universel indirect (grands électeurs) · <strong>6 ans</strong></td>
+                    <td>Renouvelé par moitié tous les 3 ans. Représente les collectivités territoriales. Vote les lois, ne peut pas être dissous et ne peut pas renverser le Gouvernement.</td>
+                  </tr>
+                  <tr>
+                    <td><strong>Conseil constitutionnel</strong></td>
+                    <td>9 membres nommés pour <strong>9 ans</strong> (3 tous les 3 ans) + anciens Présidents de la République membres de droit à vie</td>
+                    <td>Vérifie que les lois respectent la Constitution (une loi contraire n'est pas promulguée ou est abrogée). Veille aussi à la régularité des élections présidentielles, législatives et des référendums.</td>
+                  </tr>
+                  <tr>
+                    <td><strong>Défenseur des droits</strong></td>
+                    <td>Autorité indépendante · mandat de <strong>6 ans</strong> non renouvelable</td>
+                    <td>Veille au respect des droits et libertés : accès aux services publics, lutte contre les discriminations, protection des droits de l'enfant, déontologie de la sécurité.</td>
+                  </tr>
+                </tbody>
+              </table>
+              <div class="hub-keybox">
+                <strong>Comment modifier la Constitution (art. 89) ?</strong> Soit par <strong>référendum</strong>, soit par le <strong>Congrès</strong> (députés + sénateurs réunis à Versailles) à la majorité des <strong>3/5</strong> des suffrages exprimés.
+              </div>
+            </article>
+
+            <article id="t2-elections" class="hub-topic-card">
+              <h3>2.3 Droit de vote, élections et vie politique</h3>
+              <ul>
+                <li><strong>Conditions pour voter (élections nationales) :</strong> avoir au moins <strong>18 ans</strong>, posséder la <strong>nationalité française</strong>, jouir de ses droits civils et politiques et être <strong>inscrit sur les listes électorales</strong>.</li>
+                <li><strong>Inscription sur les listes électorales :</strong> <strong>obligatoire</strong> (art. L9 du Code électoral), mais sans sanction. Automatique pour les jeunes à 18 ans et pour les personnes naturalisées ; sinon en ligne (`service-public.gouv.fr`), <strong>à la mairie sur place ou par courrier</strong> (si pas d'accès internet).</li>
+                <li><strong>Voter est un droit civique, pas une obligation légale</strong> en France.</li>
+                <li><strong>Partis politiques :</strong> tout citoyen peut adhérer librement à un parti politique (liberté d'association, loi de 1901).</li>
+                <li><strong>Droits électoraux des citoyens de l'UE résidant en France :</strong> peuvent voter aux élections <strong>municipales</strong> et <strong>européennes</strong>. Aux municipales, un citoyen européen peut être candidat et devenir <strong>conseiller municipal</strong> (s'il a 18 ans et est électeur ou paie des impôts locaux dans la commune), mais <strong>ne peut pas être maire ni adjoint</strong>.</li>
+              </ul>
+              <table class="tufte-table">
+                <thead>
+                  <tr>
+                    <th>Élection</th>
+                    <th>Qui est élu ?</th>
+                    <th>Durée</th>
+                    <th>Mode de suffrage</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr><td>Présidentielle</td><td>Président de la République</td><td>5 ans</td><td>Suffrage universel direct</td></tr>
+                  <tr><td>Législatives</td><td>577 députés (Assemblée nationale)</td><td>5 ans</td><td>Suffrage universel direct</td></tr>
+                  <tr><td>Sénatoriales</td><td>348 sénateurs (Sénat)</td><td>6 ans</td><td>Suffrage universel indirect (grands électeurs)</td></tr>
+                  <tr><td>Municipales</td><td>Conseillers municipaux (qui élisent ensuite le maire)</td><td>6 ans</td><td>Suffrage universel direct</td></tr>
+                  <tr><td>Départementales / Régionales</td><td>Conseillers départementaux / régionaux</td><td>6 ans</td><td>Suffrage universel direct</td></tr>
+                  <tr><td>Européennes</td><td>Députés européens (Parlement européen)</td><td>5 ans</td><td>Suffrage universel direct</td></tr>
+                </tbody>
+              </table>
+              <div class="hub-tip"><strong>Piège QCM :</strong> Les <strong>sénateurs</strong> et les <strong>maires</strong> sont élus <em>indirectement</em>. Le <strong>préfet</strong> et le <strong>Premier ministre</strong> ne sont pas élus : ils sont <em>nommés</em>.</div>
+            </article>
+
+            <article id="t2-territoire" class="hub-topic-card">
+              <h3>2.4 Découpage administratif et collectivités territoriales</h3>
+              <p>La France est organisée en trois niveaux de collectivités territoriales décentralisées :</p>
+              <ul>
+                <li><strong>La Commune :</strong> dirigée par le <strong>maire</strong> (élu pour 6 ans par le conseil municipal). Il représente la commune, prépare et exécute le budget et les délibérations du conseil municipal, est officier d'état civil. La mairie gère les <strong>écoles maternelles et élémentaires publiques</strong> (en lien avec l'Éducation nationale).</li>
+                <li><strong>Le Département (101 au total : 96 en métropole + 5 outre-mer) :</strong> le <strong>préfet</strong> y représente l'État et incarne l'autorité de l'État. Le conseil départemental gère notamment les <strong>collèges publics</strong> et l'action sociale.</li>
+                <li><strong>La Région (18 au total : 13 en métropole + 5 outre-mer) :</strong> le conseil régional gère notamment les <strong>lycées</strong>, le développement économique et les <strong>transports régionaux</strong> (Autorité Organisatrice de la Mobilité Régionale — AOMR).</li>
+              </ul>
+            </article>
+
+            <article id="t2-ue" class="hub-topic-card">
+              <h3>2.5 L'Union européenne (UE)</h3>
+              <ul>
+                <li><strong>Composition :</strong> <strong>27 États membres</strong> (au 1er janvier 2025). Les <strong>6 pays fondateurs</strong> sont : <strong>Allemagne, Belgique, France, Italie, Luxembourg, Pays-Bas</strong>. Dernier État entré : la <strong>Croatie (2013)</strong>. État ayant quitté l'UE : le <strong>Royaume-Uni (2020)</strong>.</li>
+                <li><strong>Étapes de construction :</strong>
+                  <ul>
+                    <li><strong>9 mai 1950 :</strong> Déclaration Schuman → commémorée chaque <strong>9 mai (Journée de l'Europe)</strong>.</li>
+                    <li><strong>1951 :</strong> création de la <strong>CECA</strong> (Communauté européenne du charbon et de l'acier), pour créer une interdépendance pacifique (surtout France/Allemagne).</li>
+                    <li><strong>1957 :</strong> Traité de Rome créant la <strong>CEE</strong> (Communauté économique européenne).</li>
+                    <li><strong>1992 :</strong> <strong>Traité de Maastricht</strong> (signé le 7 février 1992, entré en vigueur en 1993) — fonde officiellement l'<strong>Union européenne</strong> et crée la <strong>citoyenneté européenne</strong>.</li>
+                    <li><strong>2002 :</strong> mise en circulation des pièces et billets en <strong>euro</strong> (monnaie créée pour les banques dès 1999).</li>
+                  </ul>
+                </li>
+                <li><strong>Symboles de l'UE :</strong> drapeau bleu avec un cercle de <strong>12 étoiles dorées</strong> (symbole d'unité, de solidarité et d'harmonie — <em>pas</em> le nombre de pays), devise <strong>« Unie dans la diversité »</strong>, hymne <strong>« L'Ode à la Joie »</strong> (composé par <strong>Ludwig van Beethoven</strong>), monnaie <strong>euro</strong>.</li>
+                <li><strong>Principales institutions et leurs sièges :</strong>
+                  <ul>
+                    <li><strong>Parlement européen :</strong> siège à <strong>Strasbourg</strong> ; députés européens élus tous les 5 ans au suffrage universel direct par les citoyens de chaque pays membre.</li>
+                    <li><strong>Commission européenne :</strong> siège à <strong>Bruxelles</strong> ; propose les lois européennes et veille au respect des traités.</li>
+                    <li><strong>Banque centrale européenne (BCE) :</strong> siège à <strong>Francfort</strong> ; gère l'euro et la politique monétaire.</li>
+                    <li><strong>Conseil de l'UE</strong> (ministres des 27, co-législateur avec le Parlement) et <strong>Conseil européen</strong> (chefs d'État ou de gouvernement, grandes orientations).</li>
+                  </ul>
+                </li>
+              </ul>
+            </article>
+          </div>
+
+          <div class="hub-done-bar">
+            <span>Fin du <strong>Thème 2</strong></span>
+            <button type="button" class="btn btn--ok hub-mark-btn" data-mark-theme="2">Marquer le Thème 2 comme relu ✓</button>
+          </div>
+        </section>
+
+        <!-- ==================== THÈME 3 ==================== -->
+        <section class="hub-theme-panel" data-theme-panel="3" id="panel-3" aria-labelledby="tab-3">
+          <div class="chapter-banner">
+            <h2>3. Droits et devoirs</h2>
+            <span class="pill pill--target">11 questions / 40 (2 droits · 3 devoirs · 6 mises en situation)</span>
+          </div>
+
+          <div class="hub-card-grid">
+            <article id="t3-droits" class="hub-topic-card">
+              <h3>3.1 Les textes fondateurs et les droits fondamentaux</h3>
+              <p>Être <strong>citoyen d'un État</strong>, c'est être membre de la communauté politique représentée par cet État et disposer à la fois de droits et de devoirs.</p>
+              <ul>
+                <li><strong>Déclaration des droits de l'homme et du citoyen (DDHC — 26 août 1789) :</strong> texte fondateur adopté pendant la Révolution française.
+                  <ul>
+                    <li><em>Article 1er :</em> <strong>« Les hommes naissent et demeurent libres et égaux en droits. »</strong> (La Déclaration universelle des droits de l'homme de 1948 ajoute : « en dignité et en droits »).</li>
+                    <li><em>Article 2 :</em> cite 4 droits fondamentaux — <strong>la liberté, la propriété, la sûreté et la résistance à l'oppression</strong>.</li>
+                    <li><em>Article 4 :</em> « La liberté consiste à pouvoir faire tout ce qui ne nuit pas à autrui » (ma liberté s'arrête là où commence celle des autres).</li>
+                  </ul>
+                </li>
+                <li><strong>Préambule de la Constitution de 1946 :</strong> consacre les <strong>droits économiques et sociaux</strong> (droit au travail, <strong>droit de grève</strong> pour exprimer des revendications professionnelles collectives, liberté syndicale, protection de la santé, sécurité sociale, égalité femmes-hommes).</li>
+                <li><strong>Charte de l'environnement (2004) :</strong> adossée à la Constitution ; droit à un environnement équilibré et <strong>devoir de chacun</strong> de participer à sa préservation.</li>
+                <li><strong>Libertés publiques clés :</strong>
+                  <ul>
+                    <li><strong>Liberté de la presse :</strong> s'exprimer, produire et diffuser des informations dans le respect des lois.</li>
+                    <li><strong>Liberté de circulation :</strong> se déplacer librement dans un pays, le quitter et y revenir.</li>
+                    <li><strong>Droit à la sûreté :</strong> protège toute personne contre une <strong>arrestation arbitraire</strong>.</li>
+                    <li><strong>Respect de la dignité humaine :</strong> interdit toute situation où une personne subit ou commet des actes humiliants ou dégradants (ex. prostitution, traite des êtres humains).</li>
+                  </ul>
+                </li>
+                <li><strong>Restriction des droits :</strong> l'État ne peut limiter une liberté que par la loi, au nom de l'<strong>ordre public</strong> (sécurité, santé publique), de l'<strong>intérêt général</strong> ou de la protection des droits d'autrui (ex. interdiction des discours de haine).</li>
+              </ul>
+            </article>
+
+            <article id="t3-justice" class="hub-topic-card">
+              <h3>3.2 Justice, infractions pénales et règles récentes (2024–2026)</h3>
+              <ul>
+                <li><strong>Droits en garde à vue (art. 63-1 Code de procédure pénale) :</strong> suite à une interpellation par la police, toute personne a le droit de <strong>garder le silence</strong>, d'être <strong>assistée par un avocat</strong>, d'être <strong>examinée par un médecin</strong>, de <strong>faire prévenir un proche et son employeur</strong>, et de disposer d'un <strong>interprète</strong>.</li>
+                <li><strong>Les 3 catégories d'infractions pénales (de la moins grave à la plus grave) :</strong>
+                  <ol>
+                    <li><strong>Contravention</strong> (la moins grave : amende, retrait de points — ex. la plupart des infractions au code de la route).</li>
+                    <li><strong>Délit</strong> (jugé au <strong>tribunal correctionnel</strong> : vol, violences, discrimination, injure publique, conduite sous alcool, grand excès de vitesse, délit de fuite, <strong>conduite sans permis d'une moto</strong> = jusqu'à 2 ans de prison et 15 000 € d'amende, souvent amende forfaitaire de 800 € / 1 600 € si majorée).</li>
+                    <li><strong>Crime</strong> (l'infraction la plus grave : meurtre, viol — jugé par la <strong>cour d'assises</strong>).</li>
+                  </ol>
+                </li>
+                <li><strong>Privation des droits civils et politiques (art. 131-26 Code pénal) :</strong> un juge peut prononcer cette peine complémentaire suite à un crime (jusqu'à <strong>10 ans</strong>) ou à certains délits graves (corruption, fraude électorale, terrorisme… : jusqu'à <strong>5 ans</strong>).</li>
+                <li><strong>Règles d'âge et lois récentes à connaître impérativement :</strong>
+                  <ul>
+                    <li><strong>Majorité civile :</strong> <strong>18 ans</strong>. <strong>Vente d'alcool :</strong> interdite aux <strong>moins de 18 ans</strong>.</li>
+                    <li><strong>Majorité numérique :</strong> <strong>15 ans</strong> (loi adoptée le <strong>21 juillet 2026</strong> interdisant les réseaux sociaux aux moins de 15 ans).</li>
+                    <li><strong>Où peut-on fumer ?</strong> Autorisé chez soi, dans la rue (hors abords des écoles), sur une terrasse ouverte de café ou dans un fumoir aménagé. <strong>Interdit</strong> dans les lieux fermés accueillant du public, lieux de travail, transports, et depuis le <strong>décret de l'été 2025</strong> dans les <strong>parcs, plages, abribus, abords des écoles et équipements sportifs</strong> (amende de <strong>135 €</strong>).</li>
+                    <li><strong>Carte nationale d'identité :</strong> être de nationalité française et faire la demande en mairie <strong>en personne</strong> (prise d'empreintes ; pré-demande possible en ligne).</li>
+                  </ul>
+                </li>
+              </ul>
+            </article>
+
+            <article id="t3-devoirs" class="hub-topic-card">
+              <h3>3.3 Les devoirs du citoyen et du résident</h3>
+              <ul>
+                <li><strong>Respecter la loi et autrui :</strong> interdiction absolue de la <strong>polygamie</strong> (être marié à plusieurs personnes en même temps est illégal), des violences (y compris intrafamiliales), des discriminations et des dépôts sauvages de déchets.</li>
+                <li><strong>Contribuer au financement public :</strong> déclarer ses impôts chaque année et les payer selon ses facultés est une obligation légale.</li>
+                <li><strong>Devoir de solidarité et assistance à personne en danger :</strong> porter secours à une personne en péril est <strong>obligatoire</strong>. Ne pas le faire est un <strong>délit</strong> (jusqu'à 5 ans de prison et 75 000 € d'amende). Il suffit souvent d'alerter les secours (15, 17, 18, 112).</li>
+                <li><strong>Contribuer à la Défense nationale :</strong> recensement citoyen à <strong>16 ans</strong> (dans les 3 mois) puis participation à la <strong>Journée Défense et Citoyenneté (JDC)</strong> avant 18 ans.</li>
+                <li><strong>Être juré d'assises :</strong> un <strong>devoir civique obligatoire</strong>. Peut être tiré au sort tout citoyen français âgé de <strong>23 ans ou plus</strong>, inscrit sur les listes électorales, sachant lire et écrire en français et jouissant de ses droits civiques. Le juré doit se rendre au procès, être attentif, <strong>impartial</strong> (indépendant, neutre, objectif), ne pas communiquer sur l'affaire et respecter le <strong>secret des délibérés</strong>. Refuser sans motif grave expose à une amende jusqu'à <strong>3 750 €</strong>.</li>
+                <li><strong>Citoyenneté numérique :</strong> capacité à participer de manière active, continue et responsable aux communautés en ligne et hors ligne.</li>
+                <li><strong>Devoir de mémoire :</strong> témoigner et garder vivace le souvenir d'événements vécus pour tirer les leçons du passé.</li>
+              </ul>
+            </article>
+          </div>
+
+          <div class="hub-done-bar">
+            <span>Fin du <strong>Thème 3</strong></span>
+            <button type="button" class="btn btn--ok hub-mark-btn" data-mark-theme="3">Marquer le Thème 3 comme relu ✓</button>
+          </div>
+        </section>
+
+        <!-- ==================== THÈME 4 ==================== -->
+        <section class="hub-theme-panel" data-theme-panel="4" id="panel-4" aria-labelledby="tab-4">
+          <div class="chapter-banner">
+            <h2>4. Histoire, géographie et culture</h2>
+            <span class="pill pill--target">8 questions / 40 (3 histoire · 3 géographie · 2 patrimoine)</span>
+          </div>
+
+          <div class="hub-card-grid">
+            <article id="t4-histoire" class="hub-topic-card">
+              <h3>4.1 Histoire de France : frise complète et figures clés</h3>
+              <table class="tufte-table">
+                <thead>
+                  <tr>
+                    <th>Date / Période</th>
+                    <th>Événement majeur</th>
+                    <th>Personnages &amp; précisions à retenir</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr><td>Ve s. – XVIIe s.</td><td>Royauté et Ancien Régime</td><td><strong>Clovis</strong> (roi des Francs) · Rois de France couronnés à <strong>Reims</strong> · <strong>Louis XIV</strong> (« Roi-Soleil », monarchie absolue, château de Versailles).</td></tr>
+                  <tr><td>XVIIIe s.</td><td>Lumières et traite négrière</td><td>Principal port français de la traite négrière : <strong>Nantes</strong> (puis Bordeaux, La Rochelle, Le Havre-Honfleur-Rouen). Philosophe des Lumières dénonçant l'esclavage : <strong>Montesquieu</strong>.</td></tr>
+                  <tr><td><strong>1789</strong></td><td>Révolution française</td><td>14 juillet (prise de la Bastille), 26 août (DDHC). Le roi <strong>Louis XVI</strong> est guillotiné pendant la Révolution.</td></tr>
+                  <tr><td><strong>1792</strong></td><td>Ire République</td><td>Proclamation de la République ; <strong>Rouget de Lisle</strong> écrit <em>La Marseillaise</em> à Strasbourg.</td></tr>
+                  <tr><td><strong>1804</strong></td><td>Code civil &amp; Ier Empire</td><td><strong>Napoléon Ier</strong> devient empereur et promulgue le <strong>Code civil</strong> (unifie famille, propriété, contrats).</td></tr>
+                  <tr><td><strong>1848</strong></td><td>IIe République</td><td>Suffrage universel masculin et <strong>abolition définitive de l'esclavage</strong> (décret du 27 avril 1848, porté par <strong>Victor Schœlcher</strong>).</td></tr>
+                  <tr><td><strong>1881–1882</strong></td><td>École républicaine (IIIe Rép.)</td><td>Lois <strong>Jules Ferry</strong> : école primaire <strong>gratuite (1881)</strong>, <strong>obligatoire et laïque (1882)</strong> pour filles et garçons.</td></tr>
+                  <tr><td><strong>1905</strong></td><td>Séparation Églises / État</td><td>Loi du 9 décembre 1905, socle de la laïcité.</td></tr>
+                  <tr><td><strong>1914–1918</strong></td><td>Première Guerre mondiale</td><td>Fin des combats : armistice du <strong>11 novembre 1918</strong> (jour férié).</td></tr>
+                  <tr><td><strong>1939–1945</strong></td><td>Seconde Guerre mondiale &amp; Shoah</td><td><strong>Shoah</strong> = génocide de près de 6 millions de Juifs d'Europe par l'Allemagne nazie · <strong>18 juin 1940</strong> : appel du général <strong>de Gaulle</strong> · <strong>Jean Moulin</strong> (préfet, unifie la Résistance) · Débarquement en <strong>Normandie</strong> · <strong>21 avril 1944</strong> : <strong>droit de vote et d'éligibilité des femmes</strong> (1er vote en 1945) · <strong>25 août 1944</strong> : libération de Paris · <strong>8 mai 1945</strong> : fin de la guerre en Europe.</td></tr>
+                  <tr><td><strong>1945</strong></td><td>Reconstruction mondiale &amp; sociale</td><td>Création de l'<strong>ONU</strong> (Charte de San Francisco, 26 juin 1945) et création de la <strong>Sécurité sociale</strong> (octobre 1945).</td></tr>
+                  <tr><td><strong>1948</strong></td><td>Déclaration universelle des droits de l'homme</td><td><strong>DUDH</strong> adoptée le <strong>10 décembre 1948</strong> par l'ONU : droits fondamentaux de toute personne.</td></tr>
+                  <tr><td><strong>9 mai 1950</strong></td><td>Déclaration Schuman</td><td>Première étape de la construction européenne ; commémorée par la <strong>Journée de l'Europe</strong>.</td></tr>
+                  <tr><td><strong>1951 / 1957 / 1992</strong></td><td>Construction européenne</td><td><strong>CECA (1951)</strong> → CEE / Traité de Rome (1957) → <strong>Union européenne / Maastricht (1992)</strong> → <strong>Euro (2002)</strong>.</td></tr>
+                  <tr><td><strong>1958 &amp; 1962</strong></td><td>Ve République</td><td>Constitution du 4 octobre <strong>1958</strong> voulue par Charles de Gaulle · Référendum de <strong>1962</strong> : élection du Président au suffrage universel direct (1re élection en 1965) · <strong>2000</strong> : passage au quinquennat. Anciennes colonies françaises : Algérie, Sénégal, Mali, Côte d'Ivoire, Burkina Faso, Gabon, Tchad…</td></tr>
+                  <tr><td><strong>1975 &amp; 1981</strong></td><td>Grandes lois de société</td><td><strong>Simone Veil</strong> : loi sur l'<strong>IVG (janvier 1975)</strong> (rescapée d'Auschwitz, 1re présidente du Parlement européen élu en 1979, Panthéon en 2018) · <strong>1981</strong> : abolition de la peine de mort sous <strong>François Mitterrand</strong> (loi portée par <strong>Robert Badinter</strong>).</td></tr>
+                  <tr><td><strong>2013 &amp; 2024</strong></td><td>Grandes lois de société</td><td><strong>2013</strong> : mariage pour tous (loi du 17 mai) · <strong>2024</strong> : liberté de recourir à l'IVG inscrite dans la Constitution (loi du 8 mars).</td></tr>
+                </tbody>
+              </table>
+              <div class="hub-keybox">
+                <strong>Les 8 présidents de la Ve République :</strong> Charles de Gaulle · Georges Pompidou · Valéry Giscard d'Estaing · François Mitterrand · Jacques Chirac · Nicolas Sarkozy · François Hollande · Emmanuel Macron.
+              </div>
+              <div class="hub-keybox">
+                <strong>Besoin de réviser uniquement les dates ?</strong>
+                <a href="./reference/dates-a-connaitre.html">Ouvrir la fiche mémo « Toutes les dates à connaître » →</a>
+              </div>
+            </article>
+
+            <article id="t4-geographie" class="hub-topic-card">
+              <h3>4.2 Géographie de la France et Outre-mer</h3>
+              <ul>
+                <li><strong>Population :</strong> environ <strong>69 millions d'habitants</strong> (Insee : 69,1 millions au 1er janvier 2026).</li>
+                <li><strong>Découpage territorial :</strong> <strong>18 régions</strong> (13 en métropole + 5 en outre-mer) et <strong>101 départements</strong> (96 en métropole + 5 DROM).</li>
+                <li><strong>La France d'outre-mer :</strong>
+                  <ul>
+                    <li><strong>Les 5 DROM (Départements et Régions d'Outre-mer) :</strong> <strong>Guadeloupe</strong> et <strong>Martinique</strong> (Antilles, avec Saint-Martin), <strong>Guyane</strong> (Amérique du Sud : <strong>frontière avec le Brésil</strong> et base spatiale de <strong>Kourou</strong> d'où décolle la fusée Ariane), <strong>La Réunion</strong> (océan Indien, à l'est de Madagascar) et <strong>Mayotte</strong> (océan Indien, entre Madagascar et l'Afrique — devenue le <strong>101e département en 2011</strong>).</li>
+                    <li><strong>Autres territoires d'outre-mer :</strong> collectivités (Polynésie française, Saint-Martin, Saint-Barthélemy, Saint-Pierre-et-Miquelon, Wallis-et-Futuna), <strong>Nouvelle-Calédonie</strong>, Terres australes et antarctiques françaises (TAAF) et Clipperton.</li>
+                    <li><strong>Îles métropolitaines :</strong> Corse (mer Méditerranée), île de Ré…</li>
+                  </ul>
+                </li>
+                <li><strong>Mers, océans et fleuves :</strong> mer Méditerranée (sud), océan Atlantique (ouest), <strong>la Manche</strong> (entre la France et l'Angleterre), mer du Nord. 5 grands fleuves : <strong>la Seine</strong> (traverse Paris), la Loire, la Garonne, le Rhône, le Rhin.</li>
+                <li><strong>Montagnes :</strong> <strong>les Alpes</strong> (entre la France et l'Italie — plus haute montagne : le <strong>mont Blanc</strong>, ~4 805 m ; région réputée pour ses stations de ski : <strong>Auvergne-Rhône-Alpes</strong>), <strong>les Pyrénées</strong> (entre la France et l'Espagne), le Massif central, le Jura et les Vosges.</li>
+                <li><strong>Villes, chefs-lieux et ports :</strong>
+                  <ul>
+                    <li><strong>10 plus grandes métropoles :</strong> Paris, Lyon, Marseille, Lille, Toulouse, Bordeaux, Nice, Nantes, Strasbourg, Rennes.</li>
+                    <li><strong>Chefs-lieux de régions à connaître :</strong> Auvergne-Rhône-Alpes = <strong>Lyon</strong> · Bretagne = <strong>Rennes</strong> · Provence-Alpes-Côte d'Azur = <strong>Marseille</strong>.</li>
+                    <li><strong>Principal port maritime :</strong> <strong>Marseille-Fos</strong> (1er port en tonnage ; Le Havre / HAROPA est 1er pour les conteneurs — préférer Marseille si les deux sont proposés).</li>
+                  </ul>
+                </li>
+              </ul>
+            </article>
+
+            <article id="t4-culture" class="hub-topic-card">
+              <h3>4.3 Patrimoine, arts, sciences et culture française</h3>
+              <ul>
+                <li><strong>Monuments, musées et fêtes :</strong>
+                  <ul>
+                    <li><strong>Musées à Paris :</strong> <strong>Le Louvre</strong> (où est exposée <em>la Joconde</em>), musée d'Orsay, Centre Pompidou.</li>
+                    <li><strong>Monuments clés :</strong> <strong>Tour Eiffel</strong> (construite pour l'<strong>Exposition universelle de 1889</strong>), <strong>Château de Versailles</strong> (pouvoir royal de Louis XIV), <strong>Mont-Saint-Michel</strong> (sur une île en Normandie), <strong>Panthéon</strong> (Paris), <strong>peintures préhistoriques</strong> dans les <strong>grottes de Lascaux</strong> et la <strong>grotte Chauvet du Pont d'Arc</strong>.</li>
+                    <li><strong>Visites gratuites &amp; dates :</strong> <strong>Journées européennes du patrimoine</strong> (3e week-end de septembre ; nombreux musées nationaux aussi gratuits le 1er dimanche du mois). Le <strong>1er mai</strong> symbolise la <strong>Fête du Travail</strong>.</li>
+                  </ul>
+                </li>
+                <li><strong>Grandes figures littéraires, artistiques et scientifiques :</strong>
+                  <ul>
+                    <li><em>Écrivains, dramaturges, poètes, philosophes :</em> <strong>Molière</strong> (dramaturge), <strong>Jean de La Fontaine</strong> (fables), <strong>Montesquieu</strong> (philosophe), <strong>Victor Hugo</strong> (<em>Les Misérables</em>, <em>Notre-Dame de Paris</em>), <strong>Charles Baudelaire</strong> (poète), <strong>George Sand</strong> (écrivaine), <strong>Simone de Beauvoir</strong> (philosophe), <strong>Albert Camus</strong> (écrivain/philosophe), <strong>Marguerite Yourcenar</strong> (écrivaine).</li>
+                    <li><em>Peintres, sculpteur, compositeurs :</em> <strong>Eugène Delacroix</strong> (<em>La Liberté guidant le peuple</em>), <strong>Claude Monet</strong> (<em>Les Nymphéas</em>), Édouard Manet, <strong>Paul Cézanne</strong>, <strong>Auguste Renoir</strong>, Henri Matisse, Marc Chagall · <strong>Auguste Rodin</strong> (sculpteur) · Compositeurs : <strong>Debussy, Ravel, Berlioz, Fauré, Satie</strong>.</li>
+                    <li><em>Sciences &amp; Panthéon :</em> <strong>Marie Curie</strong> (scientifique française d'origine polonaise, seule femme à avoir reçu deux prix Nobel : physique 1903 et chimie 1911) · <strong>Joséphine Baker</strong> (artiste, résistante, Panthéon 2021).</li>
+                  </ul>
+                </li>
+                <li><strong>Gastronomie française :</strong> bœuf bourguignon, coq au vin, cassoulet, tartiflette, quiche lorraine, escargots persillés, blanquette de veau, bouillabaisse, aligot, crêpes, cuisses de grenouilles.</li>
+              </ul>
+            </article>
+          </div>
+
+          <div class="hub-done-bar">
+            <span>Fin du <strong>Thème 4</strong></span>
+            <button type="button" class="btn btn--ok hub-mark-btn" data-mark-theme="4">Marquer le Thème 4 comme relu ✓</button>
+          </div>
+        </section>
+
+        <!-- ==================== THÈME 5 ==================== -->
+        <section class="hub-theme-panel" data-theme-panel="5" id="panel-5" aria-labelledby="tab-5">
+          <div class="chapter-banner">
+            <h2>5. Vivre dans la société française</h2>
+            <span class="pill pill--target">4 questions / 40 (résidence · soins · travail · école)</span>
+          </div>
+
+          <div class="hub-card-grid">
+            <article id="t5-quotidien" class="hub-topic-card">
+              <h3>5.1 Urgences, état civil, logement et vie quotidienne</h3>
+              <ul>
+                <li><strong>Numéros d'urgence (gratuits, 24h/24) :</strong> <strong>15</strong> = SAMU (urgence médicale) · <strong>17</strong> = Police / Gendarmerie · <strong>18</strong> = Sapeurs-pompiers · <strong>112</strong> = Numéro d'urgence européen · <strong>114</strong> = Urgences par SMS/visio (personnes sourdes ou malentendantes).</li>
+                <li><strong>Déclaration de naissance :</strong> <strong>toujours obligatoire</strong> pour tout enfant né en France, à la <strong>mairie du lieu de naissance</strong> (ou au bureau d'état civil de la maternité), dans les <strong>5 jours</strong> suivant l'accouchement (le jour de naissance n'est pas compté ; passé ce délai, il faut passer par le tribunal).</li>
+                <li><strong>Mariage et divorce :</strong>
+                  <ul>
+                    <li>Seul le <strong>mariage civil célébré à la mairie par le maire</strong> est reconnu légalement (ouvert aux couples de sexe différent ou de même sexe depuis la <strong>loi du 17 mai 2013</strong>). Le mariage religieux n'a pas de valeur légale.</li>
+                    <li>Le <strong>divorce</strong> peut être demandé par l'un des époux ou les deux ; il est prononcé par le juge (sauf consentement mutuel, possible sans juge par acte d'avocats enregistré chez un notaire).</li>
+                  </ul>
+                </li>
+                <li><strong>Logement, circulation et consommation :</strong>
+                  <ul>
+                    <li>Un <strong>locataire</strong> peut réaliser sans autorisation du propriétaire des <strong>petits travaux d'aménagement</strong> (peinture, papier peint, changer des prises…). Les gros travaux transformant le logement exigent l'accord écrit du propriétaire.</li>
+                    <li><strong>Stationnement sur place handicapée :</strong> interdit sans la carte mobilité inclusion (<strong>CMI « stationnement »</strong>) → amende de <strong>135 €</strong>.</li>
+                    <li><strong>Conduire un véhicule :</strong> permis valide + carte grise + <strong>assurance automobile obligatoire</strong> (au minimum responsabilité civile).</li>
+                    <li><strong>Appareil électroménager cassé (ex. machine à laver) :</strong> réparation ou remplacement gratuit par le vendeur sous la <strong>garantie légale de conformité (2 ans)</strong> ; au-delà, réparation possible avec un <strong>« bonus réparation »</strong> chez les réparateurs labellisés.</li>
+                    <li><strong>Aide juridictionnelle :</strong> aide financière permettant aux personnes à faibles ressources de bénéficier d'un avocat.</li>
+                  </ul>
+                </li>
+              </ul>
+            </article>
+
+            <article id="t5-sante" class="hub-topic-card">
+              <h3>5.2 Accès aux soins et protection santé</h3>
+              <ul>
+                <li><strong>Assurance maladie (CPAM) :</strong> l'inscription est un <strong>droit</strong> pour toute personne qui travaille ou réside en France de façon stable et régulière (<strong>PUMa</strong>). Les demandes de remboursement s'adressent à la <strong>CPAM</strong> (Caisse primaire d'assurance maladie).</li>
+                <li><strong>Carte Vitale :</strong> permet de vous identifier auprès de l'Assurance maladie et de déclencher les remboursements.</li>
+                <li><strong>Mutuelle santé (complémentaire) :</strong> complète le remboursement de l'Assurance maladie (Sécurité sociale).</li>
+                <li><strong>Tiers payant :</strong> dispositif par lequel l'Assurance maladie paie <strong>directement le professionnel de santé</strong> (le patient n'avance pas la part remboursée).</li>
+                <li><strong>Parcours de soins :</strong> pour un problème non urgent, consulter d'abord son <strong>médecin traitant</strong> ; réserver les <strong>urgences de l'hôpital</strong> aux urgences graves ou vitales.</li>
+                <li><strong>Confidentialité et droits reproductifs :</strong>
+                  <ul>
+                    <li><strong>Secret médical :</strong> un professionnel de santé ne doit pas communiquer vos informations médicales à d'autres personnes.</li>
+                    <li><strong>Contraception :</strong> un droit regroupant l'ensemble des moyens visant à éviter une grossesse.</li>
+                    <li><strong>Avortement (IVG) :</strong> légal en France depuis la loi Veil de 1975 ; la liberté de recourir à l'IVG est <strong>inscrite dans la Constitution depuis le 8 mars 2024</strong>.</li>
+                    <li><strong>Vaccinations obligatoires :</strong> protègent la santé individuelle et collective.</li>
+                  </ul>
+                </li>
+              </ul>
+            </article>
+
+            <article id="t5-travail" class="hub-topic-card">
+              <h3>5.3 Travailler en France : règles, droits et congés</h3>
+              <ul>
+                <li><strong>Texte de référence :</strong> le <strong>Code du travail</strong>.</li>
+                <li><strong>Durée légale et salaire :</strong> <strong>35 heures par semaine</strong> pour un salarié à temps plein ; salaire minimum légal garanti par le <strong>SMIC</strong> (Salaire Minimum Interprofessionnel de Croissance).</li>
+                <li><strong>Travail dissimulé (« au noir ») :</strong> strictement <strong>illégal</strong> (prive de protection sociale et viole la loi).</li>
+                <li><strong>Recherche d'emploi &amp; création d'entreprise :</strong>
+                  <ul>
+                    <li>Première démarche pour chercher un emploi : <strong>s'inscrire à France Travail</strong> (anciennement Pôle emploi).</li>
+                    <li><strong>Créer une entreprise :</strong> une <strong>femme</strong> peut créer son entreprise comme tout majeur (égalité femmes-hommes) ; une <strong>personne étrangère en situation régulière</strong> le peut si son titre de séjour l'y autorise (les citoyens de l'UE n'ont pas besoin de titre).</li>
+                    <li><strong>Travail des mineurs :</strong> possible dès <strong>16 ans</strong> avec autorisation écrite des parents (ou dès 14 ans pendant les vacances sous conditions strictes).</li>
+                  </ul>
+                </li>
+                <li><strong>Droits collectifs &amp; protection :</strong>
+                  <ul>
+                    <li><strong>Droit syndical :</strong> tout salarié peut adhérer librement au syndicat de son choix.</li>
+                    <li><strong>Conseil de prud'hommes :</strong> juridiction traitant les <strong>litiges individuels entre un employeur et un salarié</strong> survenus à l'occasion d'un contrat de travail.</li>
+                    <li><strong>Protection de la grossesse :</strong> il est strictement <strong>interdit de licencier une femme enceinte ou en congé maternité</strong> en raison de sa grossesse (discrimination punie par la loi).</li>
+                  </ul>
+                </li>
+                <li><strong>Congés familiaux :</strong>
+                  <ul>
+                    <li><strong>Congé paternité (depuis le 1er juillet 2021) :</strong> <strong>25 jours calendaires + 3 jours de congé de naissance = 28 jours</strong>, dont <strong>7 jours obligatoires</strong> (3 jours de naissance + 4 jours de paternité).</li>
+                    <li><strong>Congé parental d'éducation :</strong> tout salarié (père ou mère) ayant au moins <strong>1 an d'ancienneté</strong> dans l'entreprise à la naissance ou à l'adoption peut le demander.</li>
+                  </ul>
+                </li>
+              </ul>
+            </article>
+
+            <article id="t5-ecole" class="hub-topic-card">
+              <h3>5.4 Autorité parentale et système éducatif</h3>
+              <ul>
+                <li><strong>Autorité parentale :</strong> ensemble des droits et des devoirs des parents vis-à-vis de leur enfant mineur (sécurité, santé, entretien, éducation). <strong>En cas de divorce</strong>, l'autorité parentale continue d'être exercée <strong>en commun par le père et la mère</strong>.</li>
+                <li><strong>Interdiction des violences éducatives :</strong> il est <strong>interdit de punir physiquement ses enfants</strong> (<strong>loi du 10 juillet 2019</strong> contre les violences éducatives ordinaires).</li>
+                <li><strong>Instruction obligatoire :</strong> de <strong>3 à 16 ans</strong> pour <strong>tous les enfants</strong> résidant en France (français ou étrangers, depuis la rentrée 2019), complétée par une obligation de formation de 16 à 18 ans. L'inscription à l'école publique se fait auprès de la <strong>mairie</strong>.</li>
+                <li><strong>Sanctions en cas de non-respect :</strong> amende jusqu'à <strong>1 500 €</strong>, et jusqu'à <strong>6 mois de prison et 7 500 € d'amende</strong> si les parents refusent d'inscrire l'enfant malgré une mise en demeure.</li>
+                <li><strong>Parcours scolaire &amp; absences :</strong> école maternelle → école élémentaire → <strong>collège</strong> → <strong>lycée</strong> (diplôme : <strong>baccalauréat</strong>). Motifs d'absence acceptés : maladie de l'enfant (ou proche contagieux), réunion solennelle de famille (mariage, enterrement…), problème accidentel de transports.</li>
+                <li><strong>Rôle des parents d'élèves :</strong> voter et se présenter aux élections de représentants de parents d'élèves, rencontrer les enseignants, adhérer à une association de parents d'élèves.</li>
+                <li><strong>École inclusive :</strong>
+                  <ul>
+                    <li><em>Enfants ne parlant pas français :</em> vont à l'école comme tous les autres et bénéficient d'un enseignement adapté du français (<strong>dispositif UPE2A</strong>).</li>
+                    <li><em>Enfants en situation de handicap :</em> ont le droit d'être scolarisés, de préférence à l'<strong>école ordinaire</strong>, avec des aides dédiées (<strong>AESH</strong>, <strong>dispositifs ULIS</strong>).</li>
+                  </ul>
+                </li>
+              </ul>
+            </article>
+          </div>
+
+          <div class="hub-done-bar">
+            <span>Fin du <strong>Thème 5</strong></span>
+            <button type="button" class="btn btn--ok hub-mark-btn" data-mark-theme="5">Marquer le Thème 5 comme relu ✓</button>
+          </div>
+        </section>
+      </main>
+    </div>
+
+    <footer class="lesson-footer">
+      <span>Sources officielles : <a href="https://formation-civique.interieur.gouv.fr/" target="_blank" rel="noopener noreferrer">formation-civique.interieur.gouv.fr</a> · <a href="https://www.service-public.fr/" target="_blank" rel="noopener noreferrer">service-public.fr</a> · <a href="https://www.vie-publique.fr/" target="_blank" rel="noopener noreferrer">vie-publique.fr</a> · <a href="https://www.legifrance.gouv.fr/eli/arrete/2025/10/10/INTV2527907A/jo/texte" target="_blank" rel="noopener noreferrer">Arrêté du 10 oct. 2025</a></span>
+      <span><a href="./lessons/0007-examen-blanc-40-questions.html">Passer l'examen blanc (40 questions · 45 min) →</a></span>
+    </footer>
+  </div>
+
+  <script>
+    (function () {
+      const KEY = "exam_civ_manual_done_v1";
+      let done = {};
+      try { done = JSON.parse(localStorage.getItem(KEY) || "{}"); } catch (e) { done = {}; }
+
+      const tabs = Array.from(document.querySelectorAll("[data-theme-tab]"));
+      const panels = Array.from(document.querySelectorAll("[data-theme-panel]"));
+      const jumpLinks = Array.from(document.querySelectorAll("[data-jump-theme]"));
+      const markBtns = Array.from(document.querySelectorAll("[data-mark-theme]"));
+      const toggleAllBtn = document.getElementById("btn-toggle-all");
+      const searchInput = document.getElementById("course-search");
+      const clearSearchBtn = document.getElementById("btn-clear-search");
+      const searchStatus = document.getElementById("search-status");
+      const progText = document.getElementById("hub-progress-text");
+      const progBar = document.getElementById("hub-progress-bar");
+      const cards = Array.from(document.querySelectorAll(".hub-topic-card"));
+
+      let showAll = false;
+      let activeTheme = "1";
+      let showAllBeforeSearch = false;
+      let searchActive = false;
+
+      function normalize(value) {
+        return value
+          .normalize("NFD")
+          .replace(/[\u0300-\u036f]/g, "")
+          .replace(/[œŒ]/g, "oe")
+          .replace(/[æÆ]/g, "ae")
+          .replace(/['’]/g, "")
+          .toLowerCase();
+      }
+
+      function applyView() {
+        tabs.forEach((tab) => {
+          const isActive = !showAll && tab.dataset.themeTab === activeTheme;
+          tab.classList.toggle("is-active", isActive);
+          tab.setAttribute("aria-pressed", String(isActive));
+        });
+        panels.forEach((panel) => {
+          const isActive = showAll || panel.dataset.themePanel === activeTheme;
+          panel.classList.toggle("is-active", isActive);
+          panel.setAttribute("aria-hidden", String(!isActive));
+        });
+        if (toggleAllBtn) {
+          toggleAllBtn.textContent = showAll ? "Afficher un thème à la fois" : "Afficher les 5 thèmes d'un coup";
+          toggleAllBtn.setAttribute("aria-pressed", String(showAll));
+        }
+      }
+
+      function updateProgress() {
+        let count = 0;
+        for (let i = 1; i <= 5; i += 1) {
+          const isDone = Boolean(done[String(i)]);
+          if (isDone) count += 1;
+          const btn = document.querySelector(`[data-mark-theme="${i}"]`);
+          if (btn) {
+            btn.textContent = isDone ? `Thème ${i} relu ✓ (cliquer pour retirer)` : `Marquer le Thème ${i} comme relu ✓`;
+            btn.setAttribute("aria-pressed", String(isDone));
+          }
+        }
+        if (progText) progText.innerHTML = `Lecture : <strong>${count} / 5</strong> thèmes relus`;
+        if (progBar) {
+          progBar.style.width = `${(count / 5) * 100}%`;
+          progBar.setAttribute("aria-valuenow", String(count));
+        }
+      }
+
+      function clearSearchFilters() {
+        cards.forEach((card) => card.classList.remove("is-hidden-search"));
+      }
+
+      function resetSearch() {
+        if (searchInput) searchInput.value = "";
+        searchActive = false;
+        clearSearchFilters();
+        if (searchStatus) searchStatus.textContent = "";
+      }
+
+      function activateTheme(theme, options = {}) {
+        activeTheme = String(theme);
+        showAll = false;
+        applyView();
+        if (options.updateHash !== false) {
+          try { history.replaceState(null, "", `#theme-${activeTheme}`); } catch (e) {}
+        }
+        if (options.scroll !== false) {
+          window.scrollTo({ top: 0, behavior: "smooth" });
+        }
+      }
+
+      function themeFromHash() {
+        const themeMatch = window.location.hash.match(/^#theme-([1-5])$/);
+        if (themeMatch) return themeMatch[1];
+        const id = window.location.hash.slice(1);
+        if (!id) return null;
+        const target = document.getElementById(id);
+        const panel = target ? target.closest("[data-theme-panel]") : null;
+        return panel ? panel.dataset.themePanel : null;
+      }
+
+      tabs.forEach((tab) => {
+        tab.addEventListener("click", () => {
+          resetSearch();
+          showAllBeforeSearch = false;
+          activateTheme(tab.dataset.themeTab);
+        });
+      });
+
+      jumpLinks.forEach((link) => {
+        link.addEventListener("click", () => {
+          const wasSearching = searchActive;
+          resetSearch();
+          if (wasSearching) {
+            showAll = showAllBeforeSearch;
+            showAllBeforeSearch = false;
+          }
+          const theme = link.dataset.jumpTheme;
+          if (!showAll && activeTheme !== theme) {
+            activeTheme = theme;
+            applyView();
+          } else if (wasSearching) {
+            applyView();
+          }
+        });
+      });
+
+      if (toggleAllBtn) {
+        toggleAllBtn.addEventListener("click", () => {
+          resetSearch();
+          showAll = !showAll;
+          applyView();
+        });
+      }
+
+      function runSearch() {
+        const raw = (searchInput ? searchInput.value : "").trim();
+        if (!raw) {
+          searchActive = false;
+          clearSearchFilters();
+          showAll = showAllBeforeSearch;
+          applyView();
+          if (searchStatus) searchStatus.textContent = "";
+          return;
+        }
+
+        if (!searchActive) {
+          showAllBeforeSearch = showAll;
+          searchActive = true;
+        }
+
+        showAll = true;
+        applyView();
+
+        const terms = normalize(raw).split(/\s+/).filter(Boolean);
+        let hits = 0;
+        cards.forEach((card) => {
+          const haystack = normalize(card.textContent);
+          const match = terms.every((term) => haystack.includes(term));
+          card.classList.toggle("is-hidden-search", !match);
+          if (match) hits += 1;
+        });
+
+        if (searchStatus) {
+          searchStatus.textContent = hits === 0
+            ? `Aucune section ne contient « ${raw} ».`
+            : `${hits} section(s) trouvée(s) pour « ${raw} » sur l'ensemble des 5 thèmes.`;
+        }
+      }
+
+      if (searchInput) searchInput.addEventListener("input", runSearch);
+      if (clearSearchBtn) {
+        clearSearchBtn.addEventListener("click", () => {
+          resetSearch();
+          showAll = false;
+          showAllBeforeSearch = false;
+          applyView();
+          if (searchInput) searchInput.focus();
+        });
+      }
+
+      markBtns.forEach((btn) => {
+        btn.addEventListener("click", () => {
+          const id = btn.dataset.markTheme;
+          done[id] = !done[id];
+          try { localStorage.setItem(KEY, JSON.stringify(done)); } catch (e) {}
+          updateProgress();
+        });
+      });
+
+      document.addEventListener("keydown", (event) => {
+        const tag = document.activeElement ? document.activeElement.tagName : "";
+        const isTyping = /^(INPUT|TEXTAREA|SELECT)$/.test(tag);
+
+        if (event.key === "Escape" && document.activeElement === searchInput) {
+          resetSearch();
+          showAll = false;
+          showAllBeforeSearch = false;
+          applyView();
+          return;
+        }
+
+        if (event.key !== "/" || event.ctrlKey || event.metaKey || event.altKey || isTyping) return;
+        event.preventDefault();
+        if (searchInput) searchInput.focus();
+      });
+
+      window.addEventListener("hashchange", () => {
+        const theme = themeFromHash();
+        if (theme && !showAll && theme !== activeTheme) {
+          activeTheme = theme;
+          showAll = false;
+          applyView();
+        }
+      });
+
+      const initialTheme = themeFromHash();
+      if (initialTheme) activeTheme = initialTheme;
+      applyView();
+      updateProgress();
+
+      const targetId = window.location.hash.slice(1);
+      if (targetId && !/^theme-[1-5]$/.test(targetId)) {
+        const target = document.getElementById(targetId);
+        if (target) {
+          window.requestAnimationFrame(() => target.scrollIntoView());
+        }
+      }
+    })();
+  </script>
+
+  <script>
+    (function () {
+      var STORAGE_KEY = "exam_civ_manual_theme_v1";
+      var toggleBtn = document.getElementById("btn-theme-toggle");
+      var toggleLabel = toggleBtn ? toggleBtn.querySelector(".theme-toggle__label") : null;
+      var metaThemeColor = document.getElementById("meta-theme-color");
+      var colorSchemeQuery = window.matchMedia ? window.matchMedia("(prefers-color-scheme: dark)") : null;
+      var transitionTimer = null;
+
+      function storedTheme() {
+        try {
+          var value = localStorage.getItem(STORAGE_KEY);
+          return value === "dark" || value === "light" ? value : null;
+        } catch (e) {
+          return null;
+        }
+      }
+
+      function systemTheme() {
+        return colorSchemeQuery && colorSchemeQuery.matches ? "dark" : "light";
+      }
+
+      function applyTheme(theme, options) {
+        options = options || {};
+        var nextTheme = theme === "dark" ? "dark" : "light";
+        var root = document.documentElement;
+        var isDark = nextTheme === "dark";
+
+        if (options.animate) {
+          root.classList.add("theme-transition");
+          if (transitionTimer) window.clearTimeout(transitionTimer);
+          transitionTimer = window.setTimeout(function () {
+            root.classList.remove("theme-transition");
+          }, 250);
+        }
+
+        root.dataset.theme = nextTheme;
+        if (metaThemeColor) {
+          metaThemeColor.setAttribute("content", isDark ? "#141412" : "#fffff8");
+        }
+        if (toggleBtn) {
+          toggleBtn.setAttribute("aria-pressed", String(isDark));
+          toggleBtn.setAttribute("aria-label", isDark ? "Activer le mode clair" : "Activer le mode sombre");
+        }
+        if (toggleLabel) {
+          toggleLabel.textContent = isDark ? "Mode clair" : "Mode sombre";
+        }
+
+        if (options.persist) {
+          try {
+            localStorage.setItem(STORAGE_KEY, nextTheme);
+          } catch (e) {}
+        }
+      }
+
+      /* Thème déjà appliqué par le script du <head> avant le rendu. */
+      applyTheme(document.documentElement.dataset.theme || storedTheme() || systemTheme());
+
+      if (toggleBtn) {
+        toggleBtn.addEventListener("click", function () {
+          var nextTheme = document.documentElement.dataset.theme === "dark" ? "light" : "dark";
+          applyTheme(nextTheme, { persist: true, animate: true });
+        });
+      }
+
+      /* Sans préférence manuelle, suivre le réglage du système. */
+      if (colorSchemeQuery) {
+        var onSystemChange = function () {
+          if (!storedTheme()) {
+            applyTheme(systemTheme(), { animate: true });
+          }
+        };
+        if (typeof colorSchemeQuery.addEventListener === "function") {
+          colorSchemeQuery.addEventListener("change", onSystemChange);
+        } else if (typeof colorSchemeQuery.addListener === "function") {
+          colorSchemeQuery.addListener(onSystemChange);
+        }
+      }
+    })();
+  </script>
+</body>
+</html>
